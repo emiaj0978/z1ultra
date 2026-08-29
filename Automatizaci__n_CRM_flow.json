@@ -1,0 +1,431 @@
+{
+    "meta": {
+        "name": "Automatización CRM",
+        "description": "Bot comercial para explicar la automatización CRM y captar prospectos interesados en optimizar procesos, ventas y atención al cliente.",
+        "keywords": "crm, automatizacion, automatizar, procesos, clientes, atencion, embudos, seguimiento",
+        "version": "3.0",
+        "exported_at": "2026-08-29 14:26:42"
+    },
+    "blocks": [
+        {
+            "id": "0127b999-2188-4fa2-a9ab-5061e08eda96",
+            "bot_id": "3",
+            "type": "reply",
+            "data": "{\"uid\":\"0127b999-2188-4fa2-a9ab-5061e08eda96\",\"match_text\":\"Automatizaciones con IA\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "980",
+            "pos_y": "600",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "2b9b1611-b7d8-452c-a1c7-39d78b7a33fd",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"uid\":\"2b9b1611-b7d8-452c-a1c7-39d78b7a33fd\",\"text\":\"La soluci\\u00f3n se puede adaptar al flujo de trabajo de tu empresa\"}",
+            "pos_x": "1580",
+            "pos_y": "620",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "2faefa4f-41dc-4a0f-97c0-36a618ed5ddd",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"uid\":\"2faefa4f-41dc-4a0f-97c0-36a618ed5ddd\",\"text\":\"Perfecto, \"}",
+            "pos_x": "1820",
+            "pos_y": "940",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "45c74e47-a64d-4157-a9f0-d83b15dd6601",
+            "bot_id": "3",
+            "type": "list",
+            "data": "{\"uid\":\"45c74e47-a64d-4157-a9f0-d83b15dd6601\",\"text\":\"Seleccionar:\",\"button_text\":\"Men\\u00fa\",\"sections\":\"Secci\\u00f3n 1|Atenci\\u00f3n al cliente, WhatsApp, Gesti\\u00f3n de clientes, Ventas y seguimiento, Automatizaciones con IA, Quiero asesor\\u00eda\"}",
+            "pos_x": "640",
+            "pos_y": "360",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "4afcc158-d6ad-440a-a74d-4181ebeffc3b",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"uid\":\"4afcc158-d6ad-440a-a74d-4181ebeffc3b\",\"text\":\"El objetivo es convertir WhatsApp en una herramienta organizada para la atenci\\u00f3n y gesti\\u00f3n comercial\"}",
+            "pos_x": "1580",
+            "pos_y": "220",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "6fbb9eb5-ad32-42c2-b134-2ee2a83d8253",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"uid\":\"6fbb9eb5-ad32-42c2-b134-2ee2a83d8253\",\"text\":\"Con nuestras soluciones de automatizaci\\u00f3n CRM puedes centralizar la informaci\\u00f3n de tus clientes y reducir tareas repetitivas\"}",
+            "pos_x": "320",
+            "pos_y": "360",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "760f72e5-9eb8-47bf-8d27-d8cbbd586b89",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"uid\":\"760f72e5-9eb8-47bf-8d27-d8cbbd586b89\",\"text\":\"Puedes organizar clientes potenciales, realizar seguimientos y crear procesos que ayuden a que ninguna oportunidad quede olvidada\"}",
+            "pos_x": "1580",
+            "pos_y": "500",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "81ae7c99-b431-4279-a303-59c312e940c9",
+            "bot_id": "3",
+            "type": "reply",
+            "data": "{\"uid\":\"81ae7c99-b431-4279-a303-59c312e940c9\",\"match_text\":\"Ventas y seguimiento\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "960",
+            "pos_y": "480",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "8426becc-8c68-40c8-ae63-d994e4cf24f3",
+            "bot_id": "3",
+            "type": "reply",
+            "data": "{\"uid\":\"8426becc-8c68-40c8-ae63-d994e4cf24f3\",\"match_text\":\"Quiero asesor\\u00eda\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "980",
+            "pos_y": "760",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "919ae27a-a94d-46e9-82a7-0d17eb5cf0bc",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"uid\":\"919ae27a-a94d-46e9-82a7-0d17eb5cf0bc\",\"text\":\"Ok, en unos momentos le pondremos en contacto con un agente para que le brinde el tiempo de la creaci\\u00f3n del crm y el precio total\"}",
+            "pos_x": "2240",
+            "pos_y": "460",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_asesoria",
+            "bot_id": "3",
+            "type": "input_text",
+            "data": "{\"question\":\"\\ud83d\\udca1 Cu\\u00e9ntanos qu\\u00e9 proceso de tu negocio te gustar\\u00eda automatizar.\",\"variable\":\"crm_necesidad\",\"placeholder\":\"Escribe tu respuesta...\",\"button_label\":\"Continuar\",\"required\":\"true\",\"uid\":\"crm_asesoria\"}",
+            "pos_x": "1300",
+            "pos_y": "760",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_atencion",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"text\":\"\\ud83d\\udcac Atenci\\u00f3n al cliente\\n\\nPuedes automatizar parte de la atenci\\u00f3n para responder consultas frecuentes, orientar a tus clientes y dirigir cada conversaci\\u00f3n hacia el \\u00e1rea correspondiente.\",\"uid\":\"crm_atencion\"}",
+            "pos_x": "1260",
+            "pos_y": "80",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_bienvenida",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"text\":\"\\u2699\\ufe0f Automatizaci\\u00f3n CRM\\n\\n\\u00bfImaginas poder gestionar tus clientes de forma m\\u00e1s organizada y autom\\u00e1tica?\",\"uid\":\"crm_bienvenida\"}",
+            "pos_x": "20",
+            "pos_y": "360",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_clientes",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"text\":\"\\ud83d\\udc65 Gesti\\u00f3n de clientes\\n\\nCentraliza la informaci\\u00f3n de tus clientes y organiza mejor cada contacto.\",\"uid\":\"crm_clientes\"}",
+            "pos_x": "1260",
+            "pos_y": "360",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_contacto",
+            "bot_id": "3",
+            "type": "input_text",
+            "data": "{\"question\":\"Si deseas conocer c\\u00f3mo podr\\u00edamos implementar esta soluci\\u00f3n en tu negocio, d\\u00e9janos tu nombre.\",\"variable\":\"crm_nombre\",\"placeholder\":\"Tu nombre...\",\"button_label\":\"Continuar\",\"required\":\"true\",\"uid\":\"crm_contacto\"}",
+            "pos_x": "1900",
+            "pos_y": "440",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_final",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"text\":\"Muchas Gracias, {{crm_nombre}} por confiar en nosotros.\\n\\nHemos registrado tu inter\\u00e9s en automatizaci\\u00f3n CRM.\",\"uid\":\"crm_final\"}",
+            "pos_x": "2560",
+            "pos_y": "440",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_ia",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"text\":\"\\ud83e\\udd16 Automatizaci\\u00f3n con IA\\n\\nLa inteligencia artificial puede incorporarse a tus procesos para responder consultas, analizar informaci\\u00f3n, asistir a tus clientes y automatizar diferentes tareas.\",\"uid\":\"crm_ia\"}",
+            "pos_x": "1280",
+            "pos_y": "620",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_nombre",
+            "bot_id": "3",
+            "type": "input_text",
+            "data": "{\"question\":\"Perfecto \\ud83d\\udc4d\\n\\n\\u00bfCu\\u00e1l es tu nombre?\",\"variable\":\"crm_nombre\",\"placeholder\":\"Tu nombre...\",\"button_label\":\"Continuar\",\"required\":\"true\",\"uid\":\"crm_nombre\"}",
+            "pos_x": "1820",
+            "pos_y": "760",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_start",
+            "bot_id": "3",
+            "type": "start",
+            "data": "{\"label\":\"Inicio CRM\",\"uid\":\"crm_start\"}",
+            "pos_x": "-260",
+            "pos_y": "360",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_ventas",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"text\":\"\\ud83d\\udcc8 Ventas y seguimiento\\n\\nAutomatiza tareas relacionadas con tus oportunidades comerciales.\",\"uid\":\"crm_ventas\"}",
+            "pos_x": "1280",
+            "pos_y": "480",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "crm_whatsapp",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"text\":\"\\ud83d\\udcf2 WhatsApp\\n\\nPuedes utilizar automatizaciones para gestionar conversaciones, enviar respuestas, captar informaci\\u00f3n y dirigir a cada cliente seg\\u00fan lo que necesite.\",\"uid\":\"crm_whatsapp\"}",
+            "pos_x": "1280",
+            "pos_y": "220",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "de4fa3a3-a6b7-45df-b1fc-6b0b5e363d70",
+            "bot_id": "3",
+            "type": "reply",
+            "data": "{\"uid\":\"de4fa3a3-a6b7-45df-b1fc-6b0b5e363d70\",\"match_text\":\"Atenci\\u00f3n al cliente\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "960",
+            "pos_y": "100",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "e7df33be-97ab-4c21-9a39-e3929f6c3c52",
+            "bot_id": "3",
+            "type": "reply",
+            "data": "{\"uid\":\"e7df33be-97ab-4c21-9a39-e3929f6c3c52\",\"match_text\":\"WhatsApp\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "960",
+            "pos_y": "220",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "edae7057-2116-44a1-a338-594fc4dea410",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"uid\":\"edae7057-2116-44a1-a338-594fc4dea410\",\"text\":\"Puedes registrar datos, clasificar clientes, hacer seguimiento y mantener un historial de las interacciones\"}",
+            "pos_x": "1580",
+            "pos_y": "360",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "f9448774-0dac-4720-b820-5df1675534ed",
+            "bot_id": "3",
+            "type": "text",
+            "data": "{\"uid\":\"f9448774-0dac-4720-b820-5df1675534ed\",\"text\":\"Esto ayuda a reducir tareas repetitivas y mantener una atenci\\u00f3n m\\u00e1s organizada\"}",
+            "pos_x": "1600",
+            "pos_y": "80",
+            "created_at": "2026-08-29 13:34:24"
+        },
+        {
+            "id": "fd86d90c-551b-4001-91ee-3052c4fb6845",
+            "bot_id": "3",
+            "type": "reply",
+            "data": "{\"uid\":\"fd86d90c-551b-4001-91ee-3052c4fb6845\",\"match_text\":\"Gesti\\u00f3n de clientes\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "960",
+            "pos_y": "340",
+            "created_at": "2026-08-29 13:34:24"
+        }
+    ],
+    "edges": [
+        {
+            "id": "edge_0127b999_crm_ia",
+            "bot_id": "3",
+            "from_block_id": "0127b999-2188-4fa2-a9ab-5061e08eda96",
+            "to_block_id": "crm_ia",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_2b9b1611_crm_cont",
+            "bot_id": "3",
+            "from_block_id": "2b9b1611-b7d8-452c-a1c7-39d78b7a33fd",
+            "to_block_id": "crm_contacto",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_4afcc158_crm_cont",
+            "bot_id": "3",
+            "from_block_id": "4afcc158-d6ad-440a-a74d-4181ebeffc3b",
+            "to_block_id": "crm_contacto",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_6fbb9eb5_45c74e47",
+            "bot_id": "3",
+            "from_block_id": "6fbb9eb5-ad32-42c2-b134-2ee2a83d8253",
+            "to_block_id": "45c74e47-a64d-4157-a9f0-d83b15dd6601",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_760f72e5_crm_cont",
+            "bot_id": "3",
+            "from_block_id": "760f72e5-9eb8-47bf-8d27-d8cbbd586b89",
+            "to_block_id": "crm_contacto",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_81ae7c99_crm_vent",
+            "bot_id": "3",
+            "from_block_id": "81ae7c99-b431-4279-a303-59c312e940c9",
+            "to_block_id": "crm_ventas",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_8426becc_crm_ases",
+            "bot_id": "3",
+            "from_block_id": "8426becc-8c68-40c8-ae63-d994e4cf24f3",
+            "to_block_id": "crm_asesoria",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_919ae27a_crm_fina",
+            "bot_id": "3",
+            "from_block_id": "919ae27a-a94d-46e9-82a7-0d17eb5cf0bc",
+            "to_block_id": "crm_final",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_crm_ases_crm_nomb",
+            "bot_id": "3",
+            "from_block_id": "crm_asesoria",
+            "to_block_id": "crm_nombre",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_crm_aten_f9448774",
+            "bot_id": "3",
+            "from_block_id": "crm_atencion",
+            "to_block_id": "f9448774-0dac-4720-b820-5df1675534ed",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_crm_bien_6fbb9eb5",
+            "bot_id": "3",
+            "from_block_id": "crm_bienvenida",
+            "to_block_id": "6fbb9eb5-ad32-42c2-b134-2ee2a83d8253",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_crm_clie_edae7057",
+            "bot_id": "3",
+            "from_block_id": "crm_clientes",
+            "to_block_id": "edae7057-2116-44a1-a338-594fc4dea410",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_crm_cont_919ae27a",
+            "bot_id": "3",
+            "from_block_id": "crm_contacto",
+            "to_block_id": "919ae27a-a94d-46e9-82a7-0d17eb5cf0bc",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_crm_ia_2b9b1611",
+            "bot_id": "3",
+            "from_block_id": "crm_ia",
+            "to_block_id": "2b9b1611-b7d8-452c-a1c7-39d78b7a33fd",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_crm_nomb_919ae27a",
+            "bot_id": "3",
+            "from_block_id": "crm_nombre",
+            "to_block_id": "919ae27a-a94d-46e9-82a7-0d17eb5cf0bc",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_crm_star_crm_bien",
+            "bot_id": "3",
+            "from_block_id": "crm_start",
+            "to_block_id": "crm_bienvenida",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_crm_vent_760f72e5",
+            "bot_id": "3",
+            "from_block_id": "crm_ventas",
+            "to_block_id": "760f72e5-9eb8-47bf-8d27-d8cbbd586b89",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_crm_what_4afcc158",
+            "bot_id": "3",
+            "from_block_id": "crm_whatsapp",
+            "to_block_id": "4afcc158-d6ad-440a-a74d-4181ebeffc3b",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_de4fa3a3_crm_aten",
+            "bot_id": "3",
+            "from_block_id": "de4fa3a3-a6b7-45df-b1fc-6b0b5e363d70",
+            "to_block_id": "crm_atencion",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_e7df33be_crm_what",
+            "bot_id": "3",
+            "from_block_id": "e7df33be-97ab-4c21-9a39-e3929f6c3c52",
+            "to_block_id": "crm_whatsapp",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_edae7057_crm_cont",
+            "bot_id": "3",
+            "from_block_id": "edae7057-2116-44a1-a338-594fc4dea410",
+            "to_block_id": "crm_contacto",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_f9448774_crm_cont",
+            "bot_id": "3",
+            "from_block_id": "f9448774-0dac-4720-b820-5df1675534ed",
+            "to_block_id": "crm_contacto",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_fd86d90c_crm_clie",
+            "bot_id": "3",
+            "from_block_id": "fd86d90c-551b-4001-91ee-3052c4fb6845",
+            "to_block_id": "crm_clientes",
+            "condition_type": null,
+            "condition_value": "default"
+        }
+    ]
+}

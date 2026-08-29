@@ -1,0 +1,347 @@
+{
+    "meta": {
+        "name": "Software",
+        "description": "Bot comercial para presentar servicios de desarrollo de software (Sistemas para negocio, Páginas web, Aplicaciones móviles, Software personalizado y Asesoría) y captación de leads.",
+        "keywords": "software, sistemas, web, desarrollo, programacion, programación",
+        "version": "3.0",
+        "exported_at": "2026-08-29 14:26:24"
+    },
+    "blocks": [
+        {
+            "id": "123c57af-e102-43b8-b5ca-0b2016b820ac",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"123c57af-e102-43b8-b5ca-0b2016b820ac\",\"text\":\"\\u00bfDeseas continuar con esta opci\\u00f3n?\"}",
+            "pos_x": "2260",
+            "pos_y": "300",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "231321ec-a4ef-4dd2-a4e4-ad788f7f4c14",
+            "bot_id": "5",
+            "type": "list",
+            "data": "{\"uid\":\"231321ec-a4ef-4dd2-a4e4-ad788f7f4c14\",\"text\":\"Seleccionar:\",\"button_text\":\"Men\\u00fa\",\"sections\":\"Secci\\u00f3n 1|sistema para negocio, p\\u00e1gina web, aplicaci\\u00f3n m\\u00f3vil, no estoy seguro\"}",
+            "pos_x": "920",
+            "pos_y": "280",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "24e4b550-ba8b-4670-ab66-e0fb023d21e9",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"24e4b550-ba8b-4670-ab66-e0fb023d21e9\",\"text\":\"\\u00bfQu\\u00e9 tipo de soluci\\u00f3n est\\u00e1s buscando?\"}",
+            "pos_x": "620",
+            "pos_y": "260",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "3b639838-5cd9-448e-bf30-e0018c9fc5f8",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"3b639838-5cd9-448e-bf30-e0018c9fc5f8\",\"text\":\"Ok, un agente se pondr\\u00e1 en contracto con usted lo mas r\\u00e1pido posible\"}",
+            "pos_x": "3160",
+            "pos_y": "200",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "411cfd86-bb90-4bd5-b802-db4a6580e0d5",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"411cfd86-bb90-4bd5-b802-db4a6580e0d5\",\"text\":\"O lo podemos ayudar en algo m\\u00e1s?. con nuestros otros productos como los postres o un crm\"}",
+            "pos_x": "1980",
+            "pos_y": "580",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "52bf8371-80e9-49b8-b6a0-e9825a108c7c",
+            "bot_id": "5",
+            "type": "reply",
+            "data": "{\"uid\":\"52bf8371-80e9-49b8-b6a0-e9825a108c7c\",\"match_text\":\"P\\u00e1gina web\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "1320",
+            "pos_y": "220",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "690084d1-cfa3-4e79-9659-a732efe15de8",
+            "bot_id": "5",
+            "type": "reply",
+            "data": "{\"uid\":\"690084d1-cfa3-4e79-9659-a732efe15de8\",\"match_text\":\"Si\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "2860",
+            "pos_y": "200",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "7671b84a-6dfc-4d43-800a-310ef1ab4930",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"7671b84a-6dfc-4d43-800a-310ef1ab4930\",\"text\":\"Podemos desarrollar sistemas y plataformas adaptadas a los procesos espec\\u00edficos de cada proyecto.\"}",
+            "pos_x": "340",
+            "pos_y": "260",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "78d9cd71-d857-46aa-bd9a-a43a487bf940",
+            "bot_id": "5",
+            "type": "reply",
+            "data": "{\"uid\":\"78d9cd71-d857-46aa-bd9a-a43a487bf940\",\"match_text\":\"No\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "2860",
+            "pos_y": "400",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "86af98b6-8b95-4277-9ab4-7d843fd42483",
+            "bot_id": "5",
+            "type": "reply",
+            "data": "{\"uid\":\"86af98b6-8b95-4277-9ab4-7d843fd42483\",\"match_text\":\"Sistema para negocio\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "1320",
+            "pos_y": "80",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "ac0d20f4-04e7-4d0e-be1d-36d060faa8d0",
+            "bot_id": "5",
+            "type": "list",
+            "data": "{\"uid\":\"ac0d20f4-04e7-4d0e-be1d-36d060faa8d0\",\"text\":\"Seleccionar:\",\"button_text\":\"Men\\u00fa\",\"sections\":\"|Si, No\"}",
+            "pos_x": "2560",
+            "pos_y": "300",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "blk_05d5f55d143e4a27_7",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"blk_05d5f55d143e4a27_7\",\"text\":\"No hay problema.\\n\\nCu\\u00e9ntanos qu\\u00e9 necesitas conseguir o qu\\u00e9 problema quieres solucionar y podremos orientarte sobre qu\\u00e9 tipo de soluci\\u00f3n de software podr\\u00eda ser adecuada.\"}",
+            "pos_x": "1640",
+            "pos_y": "520",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "blk_3312628dd1d917c8_0",
+            "bot_id": "5",
+            "type": "start",
+            "data": "{\"uid\":\"blk_3312628dd1d917c8_0\"}",
+            "pos_x": "-260",
+            "pos_y": "280",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "blk_9bac9571a3c27c1d_11",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"blk_9bac9571a3c27c1d_11\",\"text\":\"El agente le preguntara las especificaciones que desea y tambi\\u00e9n le brindara el tiempo que tomara y el costo total\"}",
+            "pos_x": "3460",
+            "pos_y": "200",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "blk_add6f033d983873a_3",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"blk_add6f033d983873a_3\",\"text\":\"Podemos desarrollar sistemas para ayudarte a administrar diferentes \\u00e1reas de tu negocio\"}",
+            "pos_x": "1640",
+            "pos_y": "60",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "blk_c4b5fa2750715a37_5",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"blk_c4b5fa2750715a37_5\",\"text\":\"Desarrollamos aplicaciones m\\u00f3viles enfocadas en ofrecer una experiencia pr\\u00e1ctica y adaptada a las necesidades del proyecto.\"}",
+            "pos_x": "1640",
+            "pos_y": "360",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "blk_c57dff50ecff7c64_4",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"blk_c57dff50ecff7c64_4\",\"text\":\"Creamos p\\u00e1ginas y plataformas web adaptadas a la identidad y objetivos de cada negocio.\"}",
+            "pos_x": "1640",
+            "pos_y": "220",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "blk_eb2ce3129b01e1b0_1",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"blk_eb2ce3129b01e1b0_1\",\"text\":\"\\ud83d\\udda5\\ufe0fSoluciones de Software\\n\\nConvertimos ideas y necesidades de negocio en soluciones digitales.\"}",
+            "pos_x": "60",
+            "pos_y": "260",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "c5920bfa-db1e-4052-832e-0f015435031e",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"c5920bfa-db1e-4052-832e-0f015435031e\",\"text\":\"como: productos, ventas, clientes, usuarios, inventarios y procesos internos.\"}",
+            "pos_x": "1940",
+            "pos_y": "60",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "ce123e1c-f485-45f4-bd6e-9c9007ec2645",
+            "bot_id": "5",
+            "type": "reply",
+            "data": "{\"uid\":\"ce123e1c-f485-45f4-bd6e-9c9007ec2645\",\"match_text\":\"Aplicaci\\u00f3n m\\u00f3vil\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "1320",
+            "pos_y": "360",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "daf2f68e-aba1-4958-b4d8-761b5b564254",
+            "bot_id": "5",
+            "type": "text",
+            "data": "{\"uid\":\"daf2f68e-aba1-4958-b4d8-761b5b564254\",\"text\":\"D\\u00edganos entonces, que es lo que esta buscando para ponerlo en contacto con un agente\"}",
+            "pos_x": "3140",
+            "pos_y": "420",
+            "created_at": "2026-08-29 12:38:05"
+        },
+        {
+            "id": "e930b8fb-f2a5-46c6-a56a-2682e2bcc383",
+            "bot_id": "5",
+            "type": "reply",
+            "data": "{\"uid\":\"e930b8fb-f2a5-46c6-a56a-2682e2bcc383\",\"match_text\":\"No estoy seguro\",\"match_type\":\"exact\",\"description\":\"Se activa en respuesta espec\\u00edfica\"}",
+            "pos_x": "1320",
+            "pos_y": "520",
+            "created_at": "2026-08-29 12:38:05"
+        }
+    ],
+    "edges": [
+        {
+            "id": "edge_123c57af_ac0d20f4",
+            "bot_id": "5",
+            "from_block_id": "123c57af-e102-43b8-b5ca-0b2016b820ac",
+            "to_block_id": "ac0d20f4-04e7-4d0e-be1d-36d060faa8d0",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_24e4b550_231321ec",
+            "bot_id": "5",
+            "from_block_id": "24e4b550-ba8b-4670-ab66-e0fb023d21e9",
+            "to_block_id": "231321ec-a4ef-4dd2-a4e4-ad788f7f4c14",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_3b639838_blk_9bac",
+            "bot_id": "5",
+            "from_block_id": "3b639838-5cd9-448e-bf30-e0018c9fc5f8",
+            "to_block_id": "blk_9bac9571a3c27c1d_11",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_52bf8371_blk_c57d",
+            "bot_id": "5",
+            "from_block_id": "52bf8371-80e9-49b8-b6a0-e9825a108c7c",
+            "to_block_id": "blk_c57dff50ecff7c64_4",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_690084d1_3b639838",
+            "bot_id": "5",
+            "from_block_id": "690084d1-cfa3-4e79-9659-a732efe15de8",
+            "to_block_id": "3b639838-5cd9-448e-bf30-e0018c9fc5f8",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_7671b84a_24e4b550",
+            "bot_id": "5",
+            "from_block_id": "7671b84a-6dfc-4d43-800a-310ef1ab4930",
+            "to_block_id": "24e4b550-ba8b-4670-ab66-e0fb023d21e9",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_78d9cd71_daf2f68e",
+            "bot_id": "5",
+            "from_block_id": "78d9cd71-d857-46aa-bd9a-a43a487bf940",
+            "to_block_id": "daf2f68e-aba1-4958-b4d8-761b5b564254",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_86af98b6_blk_add6",
+            "bot_id": "5",
+            "from_block_id": "86af98b6-8b95-4277-9ab4-7d843fd42483",
+            "to_block_id": "blk_add6f033d983873a_3",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_blk_05d5_411cfd86",
+            "bot_id": "5",
+            "from_block_id": "blk_05d5f55d143e4a27_7",
+            "to_block_id": "411cfd86-bb90-4bd5-b802-db4a6580e0d5",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_blk_3312_blk_eb2c",
+            "bot_id": "5",
+            "from_block_id": "blk_3312628dd1d917c8_0",
+            "to_block_id": "blk_eb2ce3129b01e1b0_1",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_blk_add6_c5920bfa",
+            "bot_id": "5",
+            "from_block_id": "blk_add6f033d983873a_3",
+            "to_block_id": "c5920bfa-db1e-4052-832e-0f015435031e",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_blk_c4b5_123c57af",
+            "bot_id": "5",
+            "from_block_id": "blk_c4b5fa2750715a37_5",
+            "to_block_id": "123c57af-e102-43b8-b5ca-0b2016b820ac",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_blk_c57d_123c57af",
+            "bot_id": "5",
+            "from_block_id": "blk_c57dff50ecff7c64_4",
+            "to_block_id": "123c57af-e102-43b8-b5ca-0b2016b820ac",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_blk_eb2c_7671b84a",
+            "bot_id": "5",
+            "from_block_id": "blk_eb2ce3129b01e1b0_1",
+            "to_block_id": "7671b84a-6dfc-4d43-800a-310ef1ab4930",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_c5920bfa_123c57af",
+            "bot_id": "5",
+            "from_block_id": "c5920bfa-db1e-4052-832e-0f015435031e",
+            "to_block_id": "123c57af-e102-43b8-b5ca-0b2016b820ac",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_ce123e1c_blk_c4b5",
+            "bot_id": "5",
+            "from_block_id": "ce123e1c-f485-45f4-bd6e-9c9007ec2645",
+            "to_block_id": "blk_c4b5fa2750715a37_5",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_e930b8fb_blk_05d5",
+            "bot_id": "5",
+            "from_block_id": "e930b8fb-f2a5-46c6-a56a-2682e2bcc383",
+            "to_block_id": "blk_05d5f55d143e4a27_7",
+            "condition_type": null,
+            "condition_value": "default"
+        }
+    ]
+}

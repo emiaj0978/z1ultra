@@ -1,0 +1,90 @@
+{
+    "meta": {
+        "name": "Postres",
+        "description": "Asistente comercial para la sección de postres, tortas y pedidos especiales.",
+        "keywords": "postre, postres, dulce, dulces, frappes, frappe, crepe, crepes, cafés, café",
+        "version": "3.0",
+        "exported_at": "2026-08-29 14:26:33"
+    },
+    "blocks": [
+        {
+            "id": "1b479124-543c-46f6-9121-2cdd0eb52873",
+            "bot_id": "4",
+            "type": "text",
+            "data": "{\"uid\":\"1b479124-543c-46f6-9121-2cdd0eb52873\",\"text\":\"\\u00bfHay algo mas en lo que lo podamos  ayudar el d\\u00eda de hoy?\"}",
+            "pos_x": "1000",
+            "pos_y": "340",
+            "created_at": "2026-08-29 11:36:22"
+        },
+        {
+            "id": "c03cdf5f-2183-4c04-8e1c-6f3a4a2a12d1",
+            "bot_id": "4",
+            "type": "redirect",
+            "data": "{\"uid\":\"c03cdf5f-2183-4c04-8e1c-6f3a4a2a12d1\",\"url\":\"https:\\\/\\\/crepes.house\\\/\",\"send_url\":\"true\",\"message\":\"Haz clic en el enlace para que pueda ver los distintos productos que tenemos\"}",
+            "pos_x": "660",
+            "pos_y": "360",
+            "created_at": "2026-08-29 11:36:22"
+        },
+        {
+            "id": "fe36d00b-2d33-442e-98d1-b6ad0e208f26",
+            "bot_id": "4",
+            "type": "text",
+            "data": "{\"uid\":\"fe36d00b-2d33-442e-98d1-b6ad0e208f26\",\"text\":\"Visitando nuestra pagina Web en la cual que si eres un usuario nuevo podr\\u00e1s ganar diferente descuentos\"}",
+            "pos_x": "340",
+            "pos_y": "340",
+            "created_at": "2026-08-29 11:36:22"
+        },
+        {
+            "id": "postres_bienvenida",
+            "bot_id": "4",
+            "type": "text",
+            "data": "{\"text\":\"\\u00a1Bienvenido a nuestra secci\\u00f3n de postres! \\ud83c\\udf70\\ud83c\\udf70\\n\\nTenemos diferentes opciones para disfrutar, compartir o darte un peque\\u00f1o gusto\",\"uid\":\"postres_bienvenida\"}",
+            "pos_x": "40",
+            "pos_y": "320",
+            "created_at": "2026-08-29 11:36:22"
+        },
+        {
+            "id": "postres_start",
+            "bot_id": "4",
+            "type": "start",
+            "data": "{\"label\":\"Inicio Postres\",\"uid\":\"postres_start\"}",
+            "pos_x": "-260",
+            "pos_y": "340",
+            "created_at": "2026-08-29 11:36:22"
+        }
+    ],
+    "edges": [
+        {
+            "id": "edge_c03cdf5f_1b479124",
+            "bot_id": "4",
+            "from_block_id": "c03cdf5f-2183-4c04-8e1c-6f3a4a2a12d1",
+            "to_block_id": "1b479124-543c-46f6-9121-2cdd0eb52873",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_fe36d00b_c03cdf5f",
+            "bot_id": "4",
+            "from_block_id": "fe36d00b-2d33-442e-98d1-b6ad0e208f26",
+            "to_block_id": "c03cdf5f-2183-4c04-8e1c-6f3a4a2a12d1",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_postres__fe36d00b",
+            "bot_id": "4",
+            "from_block_id": "postres_bienvenida",
+            "to_block_id": "fe36d00b-2d33-442e-98d1-b6ad0e208f26",
+            "condition_type": null,
+            "condition_value": "default"
+        },
+        {
+            "id": "edge_postres__postres_",
+            "bot_id": "4",
+            "from_block_id": "postres_start",
+            "to_block_id": "postres_bienvenida",
+            "condition_type": null,
+            "condition_value": "default"
+        }
+    ]
+}

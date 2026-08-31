@@ -4,890 +4,2325 @@
         "description": "Bot Integral con OpenAI, Resp. IA, Menús de Lista Interactivos y Detección Universal de Consultas por Categoría",
         "keywords": "asistente,ia,bot,menu,ayuda,precios,empezar,hola,info",
         "version": "3.0",
-        "exported_at": "2026-08-29 15:49:56"
+        "exported_at": "2026-08-31 13:51:50"
     },
     "blocks": [
         {
-            "id": "nuevo_ia_ai_reply_global",
-            "bot_id": "6",
+            "id": "blk_0444af23782e0460_23",
+            "bot_id": "7",
+            "type": "intg_openai",
+            "data": "{\"uid\":\"nuevo_ia_openai_software\",\"system_prompt\":\"Eres el Arquitecto de Software de Z1ULTRA. Responde de forma t\\u00e9cnica pero accesible sobre desarrollo de software, p\\u00e1ginas web, apps, e-commerce, chatbots con IA, dashboards BI y sistemas para negocios. Precios: Sistema desde $350 USD, Web desde $150 USD, App desde $500 USD, E-Commerce desde $290 USD, Chatbot IA desde $180 USD, Dashboard BI desde $220 USD, Mantenimiento Cloud desde $45 USD\\\/mes. IMPORTANTE: No menciones CRM ni Postres si el usuario pregunta por software.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
+            "pos_x": "2150",
+            "pos_y": "100",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_06b6bdf4e742f67f_29",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_postres_precios\",\"text\":\"\\ud83c\\udf70 *Lista de Precios - Postres y Delicias:*\\n\\n\\u2022 \\ud83e\\udd5e *Crepes dulces y salados:* $12.00 - $18.00 USD\\n\\u2022 \\u2615 *Frapp\\u00e9s y Bebidas:* $10.00 - $15.00 USD\\n\\u2022 \\ud83e\\uddc7 *Waffles artesanales:* $14.00 - $22.00 USD\\n\\u2022 \\ud83c\\udf82 *Tortas personalizadas:* $35.00 - $65.00 USD\\n\\u2022 \\ud83c\\udf81 *Mesas tem\\u00e1ticas:* Cotizaci\\u00f3n por evento\"}",
+            "pos_x": "1550",
+            "pos_y": "1100",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_124419bfb775269c_14",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_intro\",\"text\":\"\\u2699\\ufe0f *Automatizaci\\u00f3n CRM & WhatsApp*\\n\\nCentraliza tus canales de atenci\\u00f3n, automatiza respuestas, gestiona embudos de venta y conecta agentes de IA 24\\\/7.\\n\\n\\u00bfQu\\u00e9 m\\u00f3dulo o plan te gustar\\u00eda explorar?\"}",
+            "pos_x": "950",
+            "pos_y": "350",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_14dea4be46ec0035_11",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_atencion\",\"text\":\"\\ud83d\\udcac *Atenci\\u00f3n al Cliente Automatizada*\\n\\nRespuestas autom\\u00e1ticas instant\\u00e1neas las 24 horas del d\\u00eda, men\\u00fas interactivos y derivaci\\u00f3n inteligente a asesores humanos.\"}",
+            "pos_x": "1550",
+            "pos_y": "400",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_1501afb53d5138ab_26",
+            "bot_id": "7",
+            "type": "ai_reply",
+            "data": "{\"uid\":\"nuevo_ia_postres_ia_reply\",\"system_prompt\":\"Eres un barista y asesor gastron\\u00f3mico apasionado por los postres. Sugiere combinaciones exquisitas de postres y resuelve dudas sobre ingredientes y tortas. Jam\\u00e1s hables de software ni CRM.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
+            "pos_x": "2150",
+            "pos_y": "850",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_1b0a7aee42e1d920_8",
+            "bot_id": "7",
+            "type": "input_text",
+            "data": "{\"uid\":\"nuevo_ia_cliente_nombre\",\"question\":\"\\u00a1Perfecto! \\ud83d\\ude0a\\n\\nPara continuar, \\u00bfcu\\u00e1l es tu nombre?\",\"variable\":\"nombre_cliente\"}",
+            "pos_x": "3050",
+            "pos_y": "300",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_229a56115144ab86_5",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_chat_intro\",\"text\":\"\\ud83e\\udd16 *Asistente Inteligente con OpenAI*\\n\\nPuedes hacerme cualquier pregunta sobre nuestros servicios de *Software*, planes de *CRM* o cat\\u00e1logo de *Postres*.\\n\\nEscribe tu consulta a continuaci\\u00f3n:\"}",
+            "pos_x": "950",
+            "pos_y": "1250",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_248476f850b28648_3",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_bienvenida\",\"text\":\"\\ud83d\\udc4b \\u00a1Hola! Bienvenido\\\/a.\\n\\nSomos un equipo dedicado a crear *soluciones digitales, automatizaci\\u00f3n para negocios y productos especiales*.\\n\\nEstamos aqu\\u00ed para ayudarte a encontrar lo que necesitas de una manera r\\u00e1pida y sencilla. \\ud83e\\udd16\\u2728\"}",
+            "pos_x": "350",
+            "pos_y": "300",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_26989acd94889373_2",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_asesor\",\"text\":\"\\ud83d\\udc64 *Atenci\\u00f3n Personalizada*\\n\\nUn asesor de nuestro equipo se pondr\\u00e1 en contacto contigo a la brevedad.\\n\\nSi deseas adelantar detalles de tu solicitud, puedes escribirnos directamente por este chat. \\u00a1Muchas gracias por tu preferencia! \\ud83d\\ude4c\"}",
+            "pos_x": "950",
+            "pos_y": "1500",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_28074ec1a72ec8cb_6",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_cliente_final\",\"text\":\"\\u2705 *\\u00a1Solicitud Recibida con \\u00c9xito!*\\n\\n*Resumen:*\\n\\u2022 *Cliente:* {{nombre_cliente}}\\n\\u2022 *Tel\\u00e9fono:* {{telefono_cliente}}\\n\\u2022 *Requerimiento:* {{necesidad_cliente}}\\n\\nUn asesor revisar\\u00e1 tus requerimientos y te contactar\\u00e1 con la propuesta detallada. \\u00a1Gracias por confiar en nosotros! \\ud83d\\ude80\"}",
+            "pos_x": "3950",
+            "pos_y": "300",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_2b8ec65eb4b29384_27",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_postres_intro\",\"text\":\"\\ud83c\\udf70 *Postres y Delicias Artesanales*\\n\\nDisfruta de nuestros postres preparados al momento con ingredientes de primera calidad.\\n\\n\\u00bfQu\\u00e9 delicia se te antoja hoy?\"}",
+            "pos_x": "950",
+            "pos_y": "800",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_32d112a769c52530_15",
+            "bot_id": "7",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_crm_menu\",\"title\":\"Automatizaci\\u00f3n CRM\",\"text\":\"Selecciona una opci\\u00f3n de CRM:\",\"button_text\":\"Ver Opciones CRM\",\"footer\":\"M\\u00f3dulos de automatizaci\\u00f3n\",\"sections\":\"M\\u00f3dulos y Planes CRM|\\ud83d\\udcb0 Ver planes y precios CRM::Tarifas mensuales, \\ud83d\\udcac Atenci\\u00f3n al cliente::Soporte automatizado 24\\\/7, \\ud83d\\udcf2 Automatizaci\\u00f3n WhatsApp::Flujos y respuestas r\\u00e1pidas, \\ud83d\\udc65 Gesti\\u00f3n de clientes::Base de datos y contactos, \\ud83d\\udcc8 Automatizaci\\u00f3n de ventas::Embudos y seguimiento, \\ud83e\\udd16 Automatizaci\\u00f3n con IA::Agentes inteligentes integrados, \\u2753 Asesor\\u00eda CRM con IA::Consultar con la IA sobre CRM\"}",
+            "pos_x": "1250",
+            "pos_y": "350",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_3776d0cd484b40c7_49",
+            "bot_id": "7",
+            "type": "input_phone",
+            "data": "{\"uid\":\"nuevo_ia_postres_cliente_telefono\",\"question\":\"\\ud83d\\udcf1 Ind\\u00edcanos tu n\\u00famero de tel\\u00e9fono de contacto:\",\"variable\":\"telefono_cliente\"}",
+            "pos_x": "2750",
+            "pos_y": "800",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_40a333e3add6ffce_47",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_postres_pedido\",\"text\":\"\\ud83c\\udf70 *Solicitud de Pedido de Postres*\\n\\n\\u00a1Excelente elecci\\u00f3n! Te tomaremos unos breves datos para agendar tu pedido o cotizar tu evento.\"}",
+            "pos_x": "2150",
+            "pos_y": "800",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_45e03eaf8e81e877_36",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_software_intro\",\"text\":\"\\ud83d\\udcbb *Soluciones de Software*\\n\\nCreamos diferentes tipos de soluciones digitales adaptadas a tus necesidades comerciales y operativas.\\n\\n\\u00bfQu\\u00e9 tipo de desarrollo est\\u00e1s buscando?\"}",
+            "pos_x": "950",
+            "pos_y": "100",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_4652c9d772600be0_0",
+            "bot_id": "7",
             "type": "ai_reply",
             "data": "{\"uid\":\"nuevo_ia_ai_reply_global\",\"system_prompt\":\"Eres el Asistente Inteligente de Z1ULTRA. Brinda respuestas claras, detalladas y orientadas a satisfacer las dudas del cliente.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
             "pos_x": "1850",
             "pos_y": "1250",
-            "created_at": "2026-08-29 15:30:19"
+            "created_at": "2026-08-31 12:25:41"
         },
         {
-            "id": "nuevo_ia_app",
-            "bot_id": "6",
+            "id": "blk_466bce6f50aeec33_10",
+            "bot_id": "7",
             "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_app\",\"text\":\"📱 *Aplicación Móvil*\\n\\nDesarrollo de apps nativas o híbridas para Android e iOS con panel de administración web.\\n\\n💰 *Precio:* Desde {{precio_app}} (según funcionalidades)\\n\\n_Incluye publicación en tiendas y soporte inicial._\"}",
-            "pos_x": "1550",
-            "pos_y": "100",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_asesor",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_asesor\",\"text\":\"👤 *Atención Personalizada*\\n\\nUn asesor de nuestro equipo se pondrá en contacto contigo a la brevedad.\\n\\nSi deseas adelantar detalles de tu solicitud, puedes escribirnos directamente por este chat. ¡Muchas gracias por tu preferencia! 🙌\"}",
-            "pos_x": "950",
-            "pos_y": "1500",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_bienvenida",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_bienvenida\",\"text\":\"👋 ¡Hola! Bienvenido\/a.\\n\\nSomos un equipo dedicado a crear *soluciones digitales, automatización para negocios y productos especiales*.\\n\\nEstamos aquí para ayudarte a encontrar lo que necesitas de una manera rápida y sencilla. 🤖✨\"}",
-            "pos_x": "350",
-            "pos_y": "300",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_chat_input",
-            "bot_id": "6",
-            "type": "input_text",
-            "data": "{\"uid\":\"nuevo_ia_chat_input\",\"question\":\"Escribe tu pregunta o duda aquí:\",\"variable\":\"user_query\"}",
-            "pos_x": "1250",
-            "pos_y": "1250",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_chat_intro",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_chat_intro\",\"text\":\"🤖 *Asistente Inteligente con OpenAI*\\n\\nPuedes hacerme cualquier pregunta sobre nuestros servicios de *Software*, planes de *CRM* o catálogo de *Postres*.\\n\\nEscribe tu consulta a continuación:\"}",
-            "pos_x": "950",
-            "pos_y": "1250",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_cliente_final",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_cliente_final\",\"text\":\"✅ *¡Solicitud Recibida con Éxito!*\\n\\n*Resumen:*\\n• *Cliente:* {{nombre_cliente}}\\n• *Teléfono:* {{telefono_cliente}}\\n• *Requerimiento:* {{necesidad_cliente}}\\n\\nUn asesor revisará tus requerimientos y te contactará con la propuesta detallada. ¡Gracias por confiar en nosotros! 🚀\"}",
-            "pos_x": "3950",
-            "pos_y": "300",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_cliente_necesidad",
-            "bot_id": "6",
-            "type": "input_text",
-            "data": "{\"uid\":\"nuevo_ia_cliente_necesidad\",\"question\":\"📝 Describe brevemente lo que necesitas (tipo de software, plan de CRM o pedido de postres):\",\"variable\":\"necesidad_cliente\"}",
-            "pos_x": "3650",
-            "pos_y": "300",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_cliente_nombre",
-            "bot_id": "6",
-            "type": "input_text",
-            "data": "{\"uid\":\"nuevo_ia_cliente_nombre\",\"question\":\"¡Perfecto! 😊\\n\\nPara continuar, ¿cuál es tu nombre?\",\"variable\":\"nombre_cliente\"}",
-            "pos_x": "3050",
-            "pos_y": "300",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_cliente_telefono",
-            "bot_id": "6",
-            "type": "input_phone",
-            "data": "{\"uid\":\"nuevo_ia_cliente_telefono\",\"question\":\"📱 Ahora indícanos tu número de teléfono de contacto:\",\"variable\":\"telefono_cliente\"}",
-            "pos_x": "3350",
-            "pos_y": "300",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_cotizacion",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_cotizacion\",\"text\":\"📋 *Solicitud de Cotización Personalizada*\\n\\nPara preparar tu propuesta a medida, te solicitaremos unos breves datos.\"}",
+            "data": "{\"uid\":\"nuevo_ia_cotizacion\",\"text\":\"\\ud83d\\udccb *Solicitud de Cotizaci\\u00f3n Personalizada*\\n\\nPara preparar tu propuesta a medida, te solicitaremos unos breves datos.\"}",
             "pos_x": "2750",
             "pos_y": "300",
-            "created_at": "2026-08-29 15:30:19"
+            "created_at": "2026-08-31 12:25:41"
         },
         {
-            "id": "nuevo_ia_crm_atencion",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_crm_atencion\",\"text\":\"💬 *Atención al Cliente Automatizada*\\n\\nRespuestas automáticas instantáneas las 24 horas del día, menús interactivos y derivación inteligente a asesores humanos.\"}",
-            "pos_x": "1550",
-            "pos_y": "400",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_crm_clientes",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_crm_clientes\",\"text\":\"👥 *Gestión de Clientes y Contactos*\\n\\nHistorial completo de conversaciones, etiquetas personalizadas, segmentación por intereses y control de estados de clientes.\"}",
-            "pos_x": "1550",
-            "pos_y": "600",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_crm_ia_reply",
-            "bot_id": "6",
-            "type": "ai_reply",
-            "data": "{\"uid\":\"nuevo_ia_crm_ia_reply\",\"system_prompt\":\"Eres un consultor de automatización comercial. Ayuda al cliente a diseñar su flujo de ventas y atención por WhatsApp.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
-            "pos_x": "2150",
-            "pos_y": "450",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_crm_intro",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_crm_intro\",\"text\":\"⚙️ *Automatización CRM & WhatsApp*\\n\\nCentraliza tus canales de atención, automatiza respuestas, gestiona embudos de venta y conecta agentes de IA 24\/7.\\n\\n¿Qué módulo o plan te gustaría explorar?\"}",
-            "pos_x": "950",
-            "pos_y": "350",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_crm_menu",
-            "bot_id": "6",
-            "type": "list",
-            "data": "{\"uid\":\"nuevo_ia_crm_menu\",\"title\":\"Automatización CRM\",\"text\":\"Selecciona una opción de CRM:\",\"button_text\":\"Ver Opciones CRM\",\"footer\":\"Módulos de automatización\",\"sections\":\"Módulos y Planes CRM|💰 Ver planes y precios CRM::Tarifas mensuales, 💬 Atención al cliente::Soporte automatizado 24\/7, 📲 Automatización WhatsApp::Flujos y respuestas rápidas, 👥 Gestión de clientes::Base de datos y contactos, 📈 Automatización de ventas::Embudos y seguimiento, 🤖 Automatización con IA::Agentes inteligentes integrados, ❓ Asesoría CRM con IA::Consultar con la IA sobre CRM\"}",
+            "id": "blk_47dee3cfc310e302_4",
+            "bot_id": "7",
+            "type": "input_text",
+            "data": "{\"uid\":\"nuevo_ia_chat_input\",\"question\":\"Escribe tu pregunta o duda aqu\\u00ed:\",\"variable\":\"user_query\"}",
             "pos_x": "1250",
-            "pos_y": "350",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_crm_precios",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_crm_precios\",\"text\":\"⚙️ *Planes y Tarifas - Automatización CRM:*\\n\\n• 📦 *Plan Básico:* {{precio_crm_basico}} (Respuestas automáticas, gestión de contactos)\\n• 🚀 *Plan Estándar:* {{precio_crm_estandar}} (Flujos avanzados, embudos de venta y WhatsApp multiagente)\\n• 👑 *Plan Avanzado:* {{precio_crm_avanzado}} (Automatización total con IA, integración CRM y reportes)\\n\\n_Todos los planes incluyen soporte y configuración inicial._\"}",
-            "pos_x": "1550",
-            "pos_y": "300",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_crm_ventas",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_crm_ventas\",\"text\":\"📈 *Automatización de Ventas y Embudos*\\n\\nSeguimiento automático de cotizaciones pendientes, recuperación de prospectos y aumento de tasa de cierre.\"}",
-            "pos_x": "1550",
-            "pos_y": "700",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_crm_whatsapp",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_crm_whatsapp\",\"text\":\"📲 *Automatización de WhatsApp*\\n\\nConexión con la API de WhatsApp, envío de mensajes masivos autorizados, recordatorios automáticos y sincronización con tu base de datos.\"}",
-            "pos_x": "1550",
-            "pos_y": "500",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_menu",
-            "bot_id": "6",
-            "type": "list",
-            "data": "{\"uid\":\"nuevo_ia_menu\",\"title\":\"Menú Principal\",\"text\":\"¿Qué estás buscando? Selecciona una opción del menú:\",\"button_text\":\"Ver Menú\",\"footer\":\"Selecciona una opción para continuar\",\"sections\":\"Servicios Disponibles|💻 Software::Desarrollo de software y web, ⚙️ Automatización CRM::Automatización y WhatsApp, 🍰 Postres::Catálogo de postres y tortas, 🤖 Hablar con la IA::Asistente inteligente con OpenAI, 👤 Hablar con un asesor::Atención personalizada\"}",
-            "pos_x": "650",
-            "pos_y": "300",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_openai_crm",
-            "bot_id": "6",
-            "type": "intg_openai",
-            "data": "{\"uid\":\"nuevo_ia_openai_crm\",\"system_prompt\":\"Eres el Especialista en Automatización CRM y WhatsApp de Z1ULTRA. Explica los beneficios de los planes CRM: Básico ($29\/mes), Estándar ($59\/mes), Avanzado ($99\/mes). IMPORTANTE: No menciones Software ni Postres si el usuario pregunta sobre CRM.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
-            "pos_x": "1850",
-            "pos_y": "450",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_openai_global",
-            "bot_id": "6",
-            "type": "intg_openai",
-            "data": "{\"uid\":\"nuevo_ia_openai_global\",\"system_prompt\":\"Eres el Asistente Virtual Inteligente de Z1ULTRA. Responde con amabilidad, emojis y tono profesional. Sigue estrictamente la regla de categorización: si preguntan por Software, responde SOLO software; si por CRM, SOLO CRM; si por Postres, SOLO postres.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
-            "pos_x": "1550",
             "pos_y": "1250",
-            "created_at": "2026-08-29 15:30:19"
+            "created_at": "2026-08-31 12:25:41"
         },
         {
-            "id": "nuevo_ia_openai_postres",
-            "bot_id": "6",
-            "type": "intg_openai",
-            "data": "{\"uid\":\"nuevo_ia_openai_postres\",\"system_prompt\":\"Eres el Chef Repostero de Z1ULTRA. Recomienda combinaciones deliciosas de crepes, waffles, frappés y tortas. Precios: Crepes $12-$18, Bebidas $10-$15, Waffles $14-$22, Tortas $35-$65. IMPORTANTE: No menciones Software ni CRM si el cliente pregunta por postres.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
-            "pos_x": "1850",
-            "pos_y": "850",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_openai_software",
-            "bot_id": "6",
-            "type": "intg_openai",
-            "data": "{\"uid\":\"nuevo_ia_openai_software\",\"system_prompt\":\"Eres el Arquitecto de Software de Z1ULTRA. Responde de forma técnica pero accesible sobre desarrollo de software, páginas web, apps y sistemas para negocios. Precios: Sistema desde $350 USD, Web desde $150 USD, App desde $500 USD. IMPORTANTE: No menciones CRM ni Postres si el usuario pregunta por software.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
-            "pos_x": "2150",
+            "id": "blk_49801a291b734b79_35",
+            "bot_id": "7",
+            "type": "ai_reply",
+            "data": "{\"uid\":\"nuevo_ia_software_ia_reply\",\"system_prompt\":\"Eres un consultor experto en software y desarrollo digital de Z1ULTRA. Explica alcances t\\u00e9cnicos, tecnolog\\u00edas recomendadas y tiempos estimados.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
+            "pos_x": "2450",
             "pos_y": "100",
-            "created_at": "2026-08-29 15:30:19"
+            "created_at": "2026-08-31 12:25:41"
         },
         {
-            "id": "nuevo_ia_pedidos_especiales",
-            "bot_id": "6",
+            "id": "blk_4b52ca4843da8e56_24",
+            "bot_id": "7",
             "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_pedidos_especiales\",\"text\":\"🎁 *Pedidos Especiales y Mesas de Dulces*\\n\\nArmamos paquetes para eventos con mini postres, crepes en vivo y mesas temáticas.\\n\\n_Indícanos la fecha y cantidad de invitados para coordinar._\"}",
+            "data": "{\"uid\":\"nuevo_ia_pedidos_especiales\",\"text\":\"\\ud83c\\udf81 *Pedidos Especiales y Mesas de Dulces*\\n\\nArmamos paquetes para eventos con mini postres, crepes en vivo y mesas tem\\u00e1ticas.\\n\\n_Ind\\u00edcanos la fecha y cantidad de invitados para coordinar._\"}",
             "pos_x": "1550",
             "pos_y": "1000",
-            "created_at": "2026-08-29 15:30:19"
+            "created_at": "2026-08-31 12:25:41"
         },
         {
-            "id": "nuevo_ia_postres_catalogo",
-            "bot_id": "6",
-            "type": "cards",
-            "data": "{\"uid\":\"nuevo_ia_postres_catalogo\",\"cards_data\":\"🥞 Crepes Dulces y Salados|Desde $12.00 USD. Variedad de frutas, nutella y queso.\\n☕ Frappés y Bebidas Frías|Desde $10.00 USD. Café, chocolate y frutas naturales.\\n🧇 Waffles Artesanales|Desde $14.00 USD. Masa crujiente con toppings gourmet.\\n🎂 Tortas para Ocasiones|Desde $35.00 USD. Chocolate, vainilla, red velvet y personalizadas.\"}",
-            "pos_x": "1550",
-            "pos_y": "800",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_postres_ia_reply",
-            "bot_id": "6",
-            "type": "ai_reply",
-            "data": "{\"uid\":\"nuevo_ia_postres_ia_reply\",\"system_prompt\":\"Eres un barista y asesor gastronómico apasionado por los postres. Sugiere combinaciones exquisitas y resuelve dudas sobre ingredientes.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
-            "pos_x": "2150",
-            "pos_y": "850",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_postres_intro",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_postres_intro\",\"text\":\"🍰 *Postres y Delicias Artesanales*\\n\\nDisfruta de nuestros postres preparados al momento con ingredientes de primera calidad.\\n\\n¿Qué delicia se te antoja hoy?\"}",
-            "pos_x": "950",
-            "pos_y": "800",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_postres_menu",
-            "bot_id": "6",
-            "type": "list",
-            "data": "{\"uid\":\"nuevo_ia_postres_menu\",\"title\":\"Postres y Delicias\",\"text\":\"Selecciona una opción de postres:\",\"button_text\":\"Ver Catálogo\",\"footer\":\"Delicias artesanales\",\"sections\":\"Catálogo de Postres|🍰 Ver postres::Crepes, waffles y especialidades, 🎂 Tortas para eventos::Tortas temáticas y personalizadas, 🎁 Pedidos especiales::Eventos y fechas especiales, 💰 Ver precios Postres::Lista de tarifas de la carta, 🍓 Recomendación con IA::Sugerencia de postre según tus gustos\"}",
-            "pos_x": "1250",
-            "pos_y": "800",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_postres_precios",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_postres_precios\",\"text\":\"🍰 *Lista de Precios - Postres y Delicias:*\\n\\n• 🥞 *Crepes dulces y salados:* $12.00 - $18.00 USD\\n• ☕ *Frappés y Bebidas:* $10.00 - $15.00 USD\\n• 🧇 *Waffles artesanales:* $14.00 - $22.00 USD\\n• 🎂 *Tortas personalizadas:* $35.00 - $65.00 USD\\n• 🎁 *Mesas temáticas:* Cotización por evento\"}",
-            "pos_x": "1550",
-            "pos_y": "1100",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_respuesta_display",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_respuesta_display\",\"text\":\"🤖 *Respuesta del Asistente:*\\n\\n{{respuesta_openai}}\"}",
-            "pos_x": "2150",
-            "pos_y": "1250",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_respuesta_opciones",
-            "bot_id": "6",
-            "type": "list",
-            "data": "{\"uid\":\"nuevo_ia_respuesta_opciones\",\"title\":\"Siguientes Pasos\",\"text\":\"¿Deseas realizar otra consulta o continuar con alguna opción?\",\"button_text\":\"Opciones\",\"footer\":\"Elige cómo deseas continuar\",\"sections\":\"Navegación y Acciones|📋 Menú Principal::Volver al menú de inicio, 📋 Quiero una cotización::Solicitar presupuesto a medida, 🤖 Hacer otra pregunta a la IA::Escribir otra consulta, 👤 Hablar con un asesor::Atención humana directa\"}",
+            "id": "blk_4b778d102dad42c5_48",
+            "bot_id": "7",
+            "type": "input_text",
+            "data": "{\"uid\":\"nuevo_ia_postres_cliente_nombre\",\"question\":\"\\u00a1Perfecto! \\ud83d\\ude0b\\n\\nPara agendar tu pedido, ind\\u00edcanos tu nombre:\",\"variable\":\"nombre_cliente\"}",
             "pos_x": "2450",
-            "pos_y": "1250",
-            "created_at": "2026-08-29 15:30:19"
+            "pos_y": "800",
+            "created_at": "2026-08-31 12:25:41"
         },
         {
-            "id": "nuevo_ia_sistema",
-            "bot_id": "6",
+            "id": "blk_55eb874d8fd52820_42",
+            "bot_id": "7",
             "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_sistema\",\"text\":\"🖥️ *Sistema para negocio*\\n\\nPlataforma integral para gestionar ventas, inventario, clientes, cuentas por cobrar, facturación y reportes en tiempo real.\\n\\n💰 *Precio:* Desde {{precio_sistema}} (según módulos requeridos)\\n\\n_El precio varía según el alcance y usuarios necesarios._\"}",
+            "data": "{\"uid\":\"nuevo_ia_ecommerce\",\"text\":\"\\ud83d\\udecd\\ufe0f *Tienda Online \\\/ E-Commerce*\\n\\nPlataforma de comercio electr\\u00f3nico con cat\\u00e1logo de productos, carrito de compras, pasarelas de pago (Stripe, PayPal, MercadoPago) y panel de gesti\\u00f3n de pedidos.\\n\\n\\ud83d\\udcb0 *Precio:* Desde {{precio_ecommerce}} ($290.00 USD)\\n\\n_Incluye certificado SSL, pasarela de pagos integrada y capacitaci\\u00f3n._\"}",
             "pos_x": "1550",
-            "pos_y": "-100",
-            "created_at": "2026-08-29 15:30:19"
+            "pos_y": "250",
+            "created_at": "2026-08-31 12:25:41"
         },
         {
-            "id": "nuevo_ia_sistema_opciones",
-            "bot_id": "6",
-            "type": "list",
-            "data": "{\"uid\":\"nuevo_ia_sistema_opciones\",\"title\":\"Opciones de Continuación\",\"text\":\"¿Cómo deseas continuar?\",\"button_text\":\"Opciones\",\"footer\":\"Elige tu siguiente paso\",\"sections\":\"Acciones|💰 Ver precios Software::Consultar lista de tarifas, 📋 Quiero una cotización::Solicitar presupuesto a medida, 🤖 Preguntar a la IA::Resolver dudas técnicas con IA, 🔙 Volver al Menú::Regresar al inicio\"}",
-            "pos_x": "1850",
-            "pos_y": "50",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_software_custom",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_software_custom\",\"text\":\"🔧 *Sistema Personalizado a Medida*\\n\\nDesarrollo exclusivo adaptado a la lógica y flujos específicos de tu empresa o startup.\\n\\n💰 *Precio:* Cotización a medida según requerimientos técnicos.\\n\\n_Cuéntanos qué necesitas y elaboramos la propuesta._\"}",
-            "pos_x": "1550",
-            "pos_y": "200",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_software_ia_reply",
-            "bot_id": "6",
+            "id": "blk_5a70a84cf6f7aed9_13",
+            "bot_id": "7",
             "type": "ai_reply",
-            "data": "{\"uid\":\"nuevo_ia_software_ia_reply\",\"system_prompt\":\"Eres un consultor experto en software y desarrollo digital de Z1ULTRA. Explica alcances técnicos, tecnologías recomendadas y tiempos estimados.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
-            "pos_x": "2450",
-            "pos_y": "100",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_software_intro",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_software_intro\",\"text\":\"💻 *Soluciones de Software*\\n\\nCreamos diferentes tipos de soluciones digitales adaptadas a tus necesidades comerciales y operativas.\\n\\n¿Qué tipo de desarrollo estás buscando?\"}",
-            "pos_x": "950",
-            "pos_y": "100",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_software_menu",
-            "bot_id": "6",
-            "type": "list",
-            "data": "{\"uid\":\"nuevo_ia_software_menu\",\"title\":\"Soluciones de Software\",\"text\":\"Selecciona la opción de software que te interesa:\",\"button_text\":\"Ver Soluciones\",\"footer\":\"Elige un tipo de desarrollo\",\"sections\":\"Desarrollo de Software|🖥️ Sistema para negocio::Control de ventas e inventario, 🌐 Página web::Diseño web corporativo, 📱 Aplicación móvil::Android y iOS a medida, 🔧 Sistema personalizado::Desarrollo según requerimientos, 💡 Asesoría Software con IA::Consultar requerimientos con IA\"}",
-            "pos_x": "1250",
-            "pos_y": "100",
-            "created_at": "2026-08-29 15:30:19"
-        },
-        {
-            "id": "nuevo_ia_software_precios_texto",
-            "bot_id": "6",
-            "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_software_precios_texto\",\"text\":\"💻 *Lista de Precios - Software y Desarrollo:*\\n\\n• 🖥️ *Sistema para negocio:* Desde {{precio_sistema}}\\n• 🌐 *Página web:* Desde {{precio_web}}\\n• 📱 *Aplicación móvil:* Desde {{precio_app}}\\n• 🔧 *Desarrollo a medida:* Cotización personalizada\\n\\nTodos los proyectos incluyen garantía, soporte y capacitación.\"}",
+            "data": "{\"uid\":\"nuevo_ia_crm_ia_reply\",\"system_prompt\":\"Eres un consultor de automatizaci\\u00f3n comercial. Ayuda al cliente a dise\\u00f1ar su flujo de ventas y atenci\\u00f3n por WhatsApp.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
             "pos_x": "2150",
-            "pos_y": "-50",
-            "created_at": "2026-08-29 15:30:19"
+            "pos_y": "450",
+            "created_at": "2026-08-31 12:25:41"
         },
         {
-            "id": "nuevo_ia_start",
-            "bot_id": "6",
+            "id": "blk_5f5c6b46b721d068_12",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_clientes\",\"text\":\"\\ud83d\\udc65 *Gesti\\u00f3n de Clientes y Contactos*\\n\\nHistorial completo de conversaciones, etiquetas personalizadas, segmentaci\\u00f3n por intereses y control de estados de clientes.\"}",
+            "pos_x": "1550",
+            "pos_y": "600",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_60237386bd6c4ad8_19",
+            "bot_id": "7",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_menu\",\"title\":\"Men\\u00fa Principal\",\"text\":\"\\u00bfQu\\u00e9 est\\u00e1s buscando? Selecciona una opci\\u00f3n del men\\u00fa:\",\"button_text\":\"Ver Men\\u00fa\",\"footer\":\"Selecciona una opci\\u00f3n para continuar\",\"sections\":\"Servicios Disponibles|\\ud83d\\udcbb Software::Desarrollo de software y web, \\u2699\\ufe0f Automatizaci\\u00f3n CRM::Automatizaci\\u00f3n y WhatsApp, \\ud83c\\udf70 Postres::Cat\\u00e1logo de postres y tortas, \\ud83e\\udd16 Hablar con la IA::Asistente inteligente con OpenAI, \\ud83d\\udc64 Hablar con un asesor::Atenci\\u00f3n personalizada\"}",
+            "pos_x": "650",
+            "pos_y": "300",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_6450292ff4bac99d_51",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_postres_cliente_final\",\"text\":\"\\u2705 *\\u00a1Pedido de Postres Recibido con \\u00c9xito!*\\n\\n*Resumen de tu Pedido:*\\n\\u2022 *Cliente:* {{nombre_cliente}}\\n\\u2022 *Tel\\u00e9fono:* {{telefono_cliente}}\\n\\u2022 *Detalle del Pedido:* {{pedido_postres}}\\n\\n\\u00a1Muchas gracias por tu preferencia! \\ud83c\\udf53 Nuestro equipo de reposter\\u00eda se comunicar\\u00e1 contigo de inmediato para coordinar la entrega o evento.\"}",
+            "pos_x": "3350",
+            "pos_y": "800",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_67d114525dabe93e_9",
+            "bot_id": "7",
+            "type": "input_phone",
+            "data": "{\"uid\":\"nuevo_ia_cliente_telefono\",\"question\":\"\\ud83d\\udcf1 Ahora ind\\u00edcanos tu n\\u00famero de tel\\u00e9fono de contacto:\",\"variable\":\"telefono_cliente\"}",
+            "pos_x": "3350",
+            "pos_y": "300",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_68c7792ce84fcc47_39",
+            "bot_id": "7",
             "type": "start",
             "data": "{\"uid\":\"nuevo_ia_start\",\"label\":\"Inicio\"}",
             "pos_x": "100",
             "pos_y": "300",
-            "created_at": "2026-08-29 15:30:19"
+            "created_at": "2026-08-31 12:25:41"
         },
         {
-            "id": "nuevo_ia_tortas",
-            "bot_id": "6",
+            "id": "blk_693e432b4bea3ac6_16",
+            "bot_id": "7",
             "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_tortas\",\"text\":\"🎂 *Tortas para Eventos y Cumpleaños*\\n\\nElaboramos tortas temáticas para matrimonios, cumpleaños, aniversarios y reuniones corporativas.\\n\\n💰 *Precios:* Desde $35.00 hasta $65.00 USD (según porciones y diseño personalizado).\\n\\n_Pedidos con al menos 24 a 48 horas de anticipación._\"}",
+            "data": "{\"uid\":\"nuevo_ia_crm_precios\",\"text\":\"\\u2699\\ufe0f *Planes y Tarifas - Automatizaci\\u00f3n CRM:*\\n\\n\\u2022 \\ud83d\\udce6 *Plan B\\u00e1sico:* {{precio_crm_basico}} (Respuestas autom\\u00e1ticas, gesti\\u00f3n de contactos)\\n\\u2022 \\ud83d\\ude80 *Plan Est\\u00e1ndar:* {{precio_crm_estandar}} (Flujos avanzados, embudos de venta y WhatsApp multiagente)\\n\\u2022 \\ud83d\\udc51 *Plan Avanzado:* {{precio_crm_avanzado}} (Automatizaci\\u00f3n total con IA, integraci\\u00f3n CRM y reportes)\\n\\n_Todos los planes incluyen soporte y configuraci\\u00f3n inicial._\"}",
             "pos_x": "1550",
-            "pos_y": "900",
-            "created_at": "2026-08-29 15:30:19"
+            "pos_y": "300",
+            "created_at": "2026-08-31 12:25:41"
         },
         {
-            "id": "nuevo_ia_web",
-            "bot_id": "6",
+            "id": "blk_6a4c1c948868904a_43",
+            "bot_id": "7",
             "type": "text",
-            "data": "{\"uid\":\"nuevo_ia_web\",\"text\":\"🌐 *Página Web Profesional*\\n\\nDiseño web moderno, responsive (móvil y PC), optimizado para SEO y conversión de clientes.\\n\\n💰 *Precio:* Desde {{precio_web}} (según diseño y secciones)\\n\\n_Incluye integración con WhatsApp y formulario de contacto._\"}",
+            "data": "{\"uid\":\"nuevo_ia_bot_ia\",\"text\":\"\\ud83e\\udd16 *Chatbot IA para WhatsApp & Web*\\n\\nAgente virtual inteligente entrenado con OpenAI\\\/Gemini para responder consultas 24\\\/7, clasificar prospectos y cerrar ventas en autom\\u00e1tico.\\n\\n\\ud83d\\udcb0 *Precio:* Desde {{precio_bot_ia}} ($180.00 USD)\\n\\n_Incluye entrenamiento de IA, flujos personalizados e integraci\\u00f3n WhatsApp._\"}",
+            "pos_x": "1550",
+            "pos_y": "350",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_6ea571d01ff86bcb_30",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_respuesta_display\",\"text\":\"\\ud83e\\udd16 *Respuesta del Asistente:*\\n\\n{{respuesta_openai}}\"}",
+            "pos_x": "2150",
+            "pos_y": "1250",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_7162fd66cc880e7a_17",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_ventas\",\"text\":\"\\ud83d\\udcc8 *Automatizaci\\u00f3n de Ventas y Embudos*\\n\\nSeguimiento autom\\u00e1tico de cotizaciones pendientes, recuperaci\\u00f3n de prospectos y aumento de tasa de cierre.\"}",
+            "pos_x": "1550",
+            "pos_y": "700",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_787e2ae5b31b634d_25",
+            "bot_id": "7",
+            "type": "cards",
+            "data": "{\"uid\":\"nuevo_ia_postres_catalogo\",\"cards_data\":\"\\ud83e\\udd5e Crepes Dulces y Salados|Desde $12.00 USD. Variedad de frutas, nutella y queso.\\n\\u2615 Frapp\\u00e9s y Bebidas Fr\\u00edas|Desde $10.00 USD. Caf\\u00e9, chocolate y frutas naturales.\\n\\ud83e\\uddc7 Waffles Artesanales|Desde $14.00 USD. Masa crujiente con toppings gourmet.\\n\\ud83c\\udf82 Tortas para Ocasiones|Desde $35.00 USD. Chocolate, vainilla, red velvet y personalizadas.\"}",
+            "pos_x": "1550",
+            "pos_y": "800",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_84f2c778cbc30f7a_1",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_app\",\"text\":\"\\ud83d\\udcf1 *Aplicaci\\u00f3n M\\u00f3vil*\\n\\nDesarrollo de apps nativas o h\\u00edbridas para Android e iOS con panel de administraci\\u00f3n web.\\n\\n\\ud83d\\udcb0 *Precio:* Desde {{precio_app}} (seg\\u00fan funcionalidades)\\n\\n_Incluye publicaci\\u00f3n en tiendas y soporte inicial._\"}",
+            "pos_x": "1550",
+            "pos_y": "100",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_88111572bd35f737_21",
+            "bot_id": "7",
+            "type": "intg_openai",
+            "data": "{\"uid\":\"nuevo_ia_openai_global\",\"system_prompt\":\"Eres el Asistente Virtual Inteligente de Z1ULTRA. Responde con amabilidad, emojis y tono profesional. Sigue estrictamente la regla de categorizaci\\u00f3n: si preguntan por Software, responde SOLO software; si por CRM, SOLO CRM; si por Postres, SOLO postres.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
+            "pos_x": "1550",
+            "pos_y": "1250",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_88e3ae184f539f42_18",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_whatsapp\",\"text\":\"\\ud83d\\udcf2 *Automatizaci\\u00f3n de WhatsApp*\\n\\nConexi\\u00f3n con la API de WhatsApp, env\\u00edo de mensajes masivos autorizados, recordatorios autom\\u00e1ticos y sincronizaci\\u00f3n con tu base de datos.\"}",
+            "pos_x": "1550",
+            "pos_y": "500",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_8f0dea2f0bc4bfc8_22",
+            "bot_id": "7",
+            "type": "intg_openai",
+            "data": "{\"uid\":\"nuevo_ia_openai_postres\",\"system_prompt\":\"Eres el Chef Repostero de Z1ULTRA. Recomienda \\u00fanicamente postres, crepes, waffles, frapp\\u00e9s y tortas. Precios: Crepes $12-$18 USD, Bebidas $10-$15 USD, Waffles $14-$22 USD, Tortas $35-$65 USD. REGIA STRICTA: Eres exclusivamente de la secci\\u00f3n de postres. Jam\\u00e1s menciones software, CRM ni desarrollo t\\u00e9cnico.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
+            "pos_x": "1850",
+            "pos_y": "850",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_91c4887da4479248_50",
+            "bot_id": "7",
+            "type": "input_text",
+            "data": "{\"uid\":\"nuevo_ia_postres_cliente_detalle\",\"question\":\"\\ud83e\\uddc1 Describe tu pedido (postres deseados, sabores, cantidad, o fecha de tu evento):\",\"variable\":\"pedido_postres\"}",
+            "pos_x": "3050",
+            "pos_y": "800",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_952106834c0db589_46",
+            "bot_id": "7",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_postres_opciones\",\"title\":\"Opciones de Postres\",\"text\":\"\\u00bfQu\\u00e9 te gustar\\u00eda hacer a continuaci\\u00f3n?\",\"button_text\":\"Ver Opciones\",\"footer\":\"Postres & Delicias Artesanales\",\"sections\":\"Acciones de Postres|\\ud83d\\uded2 Realizar un pedido::Hacer tu pedido de postres o torta, \\ud83c\\udf70 Ver cat\\u00e1logo de postres::Volver a la carta de postres, \\ud83c\\udf53 Recomendaci\\u00f3n con IA::Sugerencia de postre seg\\u00fan tus gustos, \\ud83c\\udfe0 Men\\u00fa Principal::Volver al inicio\"}",
+            "pos_x": "1850",
+            "pos_y": "800",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_97e2186568d1fc9e_31",
+            "bot_id": "7",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_respuesta_opciones\",\"title\":\"Siguientes Pasos\",\"text\":\"\\u00bfDeseas realizar otra consulta o continuar con alguna opci\\u00f3n?\",\"button_text\":\"Opciones\",\"footer\":\"Elige c\\u00f3mo deseas continuar\",\"sections\":\"Navegaci\\u00f3n y Acciones|\\ud83d\\udccb Men\\u00fa Principal::Volver al men\\u00fa de inicio, \\ud83d\\udccb Quiero una cotizaci\\u00f3n::Solicitar presupuesto a medida, \\ud83e\\udd16 Hacer otra pregunta a la IA::Escribir otra consulta, \\ud83d\\udc64 Hablar con un asesor::Atenci\\u00f3n humana directa\"}",
+            "pos_x": "2450",
+            "pos_y": "1250",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_9f3ce15f20a46dac_45",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_hosting_cloud\",\"text\":\"\\u2601\\ufe0f *Mantenimiento Cloud & Seguridad SSL*\\n\\nServidor cloud de alta velocidad, actualizaciones continuas, monitoreo de seguridad 24\\\/7 y copias de respaldo automatizadas.\\n\\n\\ud83d\\udcb0 *Precio:* Desde {{precio_hosting_cloud}} ($45.00 USD\\\/mes)\\n\\n_Garantiza que tus sistemas y sitios est\\u00e9n siempre activos y protegidos._\"}",
+            "pos_x": "1550",
+            "pos_y": "550",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_a6242e11de4678b0_20",
+            "bot_id": "7",
+            "type": "intg_openai",
+            "data": "{\"uid\":\"nuevo_ia_openai_crm\",\"system_prompt\":\"Eres el Especialista en Automatizaci\\u00f3n CRM y WhatsApp de Z1ULTRA. Explica los beneficios de los planes CRM: B\\u00e1sico ($29\\\/mes), Est\\u00e1ndar ($59\\\/mes), Avanzado ($99\\\/mes). IMPORTANTE: No menciones Software ni Postres si el usuario pregunta sobre CRM.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
+            "pos_x": "1850",
+            "pos_y": "450",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_bd3e73744c0d5fda_32",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_sistema\",\"text\":\"\\ud83d\\udda5\\ufe0f *Sistema para negocio*\\n\\nPlataforma integral para gestionar ventas, inventario, clientes, cuentas por cobrar, facturaci\\u00f3n y reportes en tiempo real.\\n\\n\\ud83d\\udcb0 *Precio:* Desde {{precio_sistema}} (seg\\u00fan m\\u00f3dulos requeridos)\\n\\n_El precio var\\u00eda seg\\u00fan el alcance y usuarios necesarios._\"}",
+            "pos_x": "1550",
+            "pos_y": "-100",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_be2dac1d6acfb7a3_34",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_software_custom\",\"text\":\"\\ud83d\\udd27 *Sistema Personalizado a Medida*\\n\\nDesarrollo exclusivo adaptado a la l\\u00f3gica y flujos espec\\u00edficos de tu empresa o startup.\\n\\n\\ud83d\\udcb0 *Precio:* Cotizaci\\u00f3n a medida seg\\u00fan requerimientos t\\u00e9cnicos.\\n\\n_Cu\\u00e9ntanos qu\\u00e9 necesitas y elaboramos la propuesta._\"}",
+            "pos_x": "1550",
+            "pos_y": "200",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_c019f5fb40653e85_44",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_dashboard\",\"text\":\"\\ud83d\\udcca *Dashboard & Business Intelligence*\\n\\nPaneles interactivos en tiempo real para visualizar ventas, inventarios, KPIs clave y m\\u00e9tricas de rendimiento de tu negocio.\\n\\n\\ud83d\\udcb0 *Precio:* Desde {{precio_dashboard}} ($220.00 USD)\\n\\n_Incluye dise\\u00f1o de indicadores, conexi\\u00f3n a base de datos y reportes exportables._\"}",
+            "pos_x": "1550",
+            "pos_y": "450",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_c941a2b83348ed08_41",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_web\",\"text\":\"\\ud83c\\udf10 *P\\u00e1gina Web Profesional*\\n\\nDise\\u00f1o web moderno, responsive (m\\u00f3vil y PC), optimizado para SEO y conversi\\u00f3n de clientes.\\n\\n\\ud83d\\udcb0 *Precio:* Desde {{precio_web}} (seg\\u00fan dise\\u00f1o y secciones)\\n\\n_Incluye integraci\\u00f3n con WhatsApp y formulario de contacto._\"}",
             "pos_x": "1550",
             "pos_y": "0",
-            "created_at": "2026-08-29 15:30:19"
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_d7a972eb435991df_7",
+            "bot_id": "7",
+            "type": "input_text",
+            "data": "{\"uid\":\"nuevo_ia_cliente_necesidad\",\"question\":\"\\ud83d\\udcdd Describe brevemente lo que necesitas (tipo de software, plan de CRM o pedido de postres):\",\"variable\":\"necesidad_cliente\"}",
+            "pos_x": "3650",
+            "pos_y": "300",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_d9b9c2770f42f294_28",
+            "bot_id": "7",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_postres_menu\",\"title\":\"Postres y Delicias\",\"text\":\"Selecciona una opci\\u00f3n de postres:\",\"button_text\":\"Ver Cat\\u00e1logo\",\"footer\":\"Delicias artesanales\",\"sections\":\"Cat\\u00e1logo de Postres|\\ud83c\\udf70 Ver postres::Crepes, waffles y especialidades, \\ud83c\\udf82 Tortas para eventos::Tortas tem\\u00e1ticas y personalizadas, \\ud83c\\udf81 Pedidos especiales::Eventos y fechas especiales, \\ud83d\\udcb0 Ver precios Postres::Lista de tarifas de la carta, \\ud83c\\udf53 Recomendaci\\u00f3n con IA::Sugerencia de postre seg\\u00fan tus gustos\"}",
+            "pos_x": "1250",
+            "pos_y": "800",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_dc333e9609f5c901_38",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_software_precios_texto\",\"text\":\"\\ud83d\\udcbb *Lista de Precios - Software y Soluciones Digitales:*\\n\\n\\u2022 \\ud83d\\udda5\\ufe0f *Sistema para negocio:* Desde {{precio_sistema}} ($350 USD)\\n\\u2022 \\ud83c\\udf10 *P\\u00e1gina web:* Desde {{precio_web}} ($150 USD)\\n\\u2022 \\ud83d\\udcf1 *Aplicaci\\u00f3n m\\u00f3vil:* Desde {{precio_app}} ($500 USD)\\n\\u2022 \\ud83d\\udecd\\ufe0f *Tienda Online E-Commerce:* Desde {{precio_ecommerce}} ($290 USD)\\n\\u2022 \\ud83e\\udd16 *Chatbot IA WhatsApp:* Desde {{precio_bot_ia}} ($180 USD)\\n\\u2022 \\ud83d\\udcca *Dashboard & Analytics BI:* Desde {{precio_dashboard}} ($220 USD)\\n\\u2022 \\u2601\\ufe0f *Mantenimiento Cloud & SSL:* Desde {{precio_hosting_cloud}} ($45 USD\\\/mes)\\n\\u2022 \\ud83d\\udd27 *Desarrollo a medida:* Cotizaci\\u00f3n personalizada\\n\\nTodos los proyectos incluyen garant\\u00eda, soporte y capacitaci\\u00f3n.\"}",
+            "pos_x": "2150",
+            "pos_y": "-50",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_ede6fdf719bdc291_33",
+            "bot_id": "7",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_sistema_opciones\",\"title\":\"Opciones de Continuaci\\u00f3n\",\"text\":\"\\u00bfC\\u00f3mo deseas continuar?\",\"button_text\":\"Opciones\",\"footer\":\"Elige tu siguiente paso\",\"sections\":\"Acciones|\\ud83d\\udcb0 Ver precios Software::Consultar lista de tarifas, \\ud83d\\udccb Quiero una cotizaci\\u00f3n::Solicitar presupuesto a medida, \\ud83e\\udd16 Preguntar a la IA::Resolver dudas t\\u00e9cnicas con IA, \\ud83d\\udd19 Volver al Men\\u00fa::Regresar al inicio\"}",
+            "pos_x": "1850",
+            "pos_y": "50",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_f4153ab25f0d5392_52",
+            "bot_id": "7",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_crm_opciones\",\"title\":\"Opciones de CRM\",\"text\":\"\\u00bfC\\u00f3mo deseas continuar?\",\"button_text\":\"Ver Opciones\",\"footer\":\"Automatizaci\\u00f3n CRM & WhatsApp\",\"sections\":\"Acciones CRM|\\ud83d\\udccb Solicitar Plan CRM::Contratar o cotizar plan de CRM, \\ud83e\\udd16 Consultar con IA CRM::Asesor\\u00eda inteligente de automatizaci\\u00f3n, \\u2699\\ufe0f Ver otros m\\u00f3dulos CRM::Regresar al men\\u00fa de CRM, \\ud83c\\udfe0 Men\\u00fa Principal::Volver al inicio\"}",
+            "pos_x": "1850",
+            "pos_y": "350",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_f639f767c1f151af_37",
+            "bot_id": "7",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_software_menu\",\"title\":\"Soluciones de Software\",\"text\":\"Selecciona la opci\\u00f3n de software que te interesa:\",\"button_text\":\"Ver Soluciones\",\"footer\":\"Elige un tipo de desarrollo\",\"sections\":\"Desarrollo de Software|\\ud83d\\udda5\\ufe0f Sistema para negocio::Control de ventas e inventario, \\ud83c\\udf10 P\\u00e1gina web::Dise\\u00f1o web corporativo, \\ud83d\\udcf1 Aplicaci\\u00f3n m\\u00f3vil::Android y iOS a medida, \\ud83d\\udecd\\ufe0f Tienda Online E-Commerce::Carrito de compras y pagos, \\ud83e\\udd16 Chatbot IA WhatsApp::Agente inteligente 24\\\/7, \\ud83d\\udcca Dashboard & Analytics BI::Reportes y m\\u00e9tricas en vivo, \\u2601\\ufe0f Mantenimiento Cloud & SSL::Hosting seguro y respaldos, \\ud83d\\udd27 Sistema personalizado::Desarrollo seg\\u00fan requerimientos, \\ud83d\\udca1 Asesor\\u00eda Software con IA::Consultar requerimientos con IA\"}",
+            "pos_x": "1250",
+            "pos_y": "100",
+            "created_at": "2026-08-31 12:25:41"
+        },
+        {
+            "id": "blk_f6858a735fcd628f_40",
+            "bot_id": "7",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_tortas\",\"text\":\"\\ud83c\\udf82 *Tortas para Eventos y Cumplea\\u00f1os*\\n\\nElaboramos tortas tem\\u00e1ticas para matrimonios, cumplea\\u00f1os, aniversarios y reuniones corporativas.\\n\\n\\ud83d\\udcb0 *Precios:* Desde $35.00 hasta $65.00 USD (seg\\u00fan porciones y dise\\u00f1o personalizado).\\n\\n_Pedidos con al menos 24 a 48 horas de anticipaci\\u00f3n._\"}",
+            "pos_x": "1550",
+            "pos_y": "900",
+            "created_at": "2026-08-31 12:25:41"
         }
     ],
     "edges": [
         {
-            "id": "edge_app_opciones",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_app",
-            "to_block_id": "nuevo_ia_sistema_opciones",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_bienvenida_menu",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_bienvenida",
-            "to_block_id": "nuevo_ia_menu",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_chat_input_openai",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_chat_input",
-            "to_block_id": "nuevo_ia_openai_global",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_chat_intro_input",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_chat_intro",
-            "to_block_id": "nuevo_ia_chat_input",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_cotiza_nombre",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_cotizacion",
-            "to_block_id": "nuevo_ia_cliente_nombre",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_crm_atencion_cotiza",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_atencion",
-            "to_block_id": "nuevo_ia_cotizacion",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_crm_clientes_cotiza",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_clientes",
-            "to_block_id": "nuevo_ia_cotizacion",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_crm_ia_reply_opc",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_ia_reply",
-            "to_block_id": "nuevo_ia_respuesta_opciones",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_crm_intro_menu",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_intro",
-            "to_block_id": "nuevo_ia_crm_menu",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_crm_menu_atencion",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_menu",
-            "to_block_id": "nuevo_ia_crm_atencion",
+            "id": "edge_006d440d8b03b42d_138",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
             "condition_type": "match",
-            "condition_value": "💬 Atención al cliente"
+            "condition_value": "crepe"
         },
         {
-            "id": "edge_crm_menu_clientes",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_menu",
-            "to_block_id": "nuevo_ia_crm_clientes",
+            "id": "edge_011c960c219f6397_212",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
             "condition_type": "match",
-            "condition_value": "👥 Gestión de clientes"
+            "condition_value": "app"
         },
         {
-            "id": "edge_crm_menu_ia_asesor",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_menu",
-            "to_block_id": "nuevo_ia_openai_crm",
+            "id": "edge_01f9d0b814a4f699_202",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_229a56115144ab86_5",
             "condition_type": "match",
-            "condition_value": "❓ Asesoría CRM con IA"
+            "condition_value": "pregunta"
         },
         {
-            "id": "edge_crm_menu_ia_auto",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_menu",
-            "to_block_id": "nuevo_ia_openai_crm",
+            "id": "edge_029779c85aa152b9_221",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
             "condition_type": "match",
-            "condition_value": "🤖 Automatización con IA"
+            "condition_value": "postre"
         },
         {
-            "id": "edge_crm_menu_precios",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_menu",
-            "to_block_id": "nuevo_ia_crm_precios",
+            "id": "edge_029e788c297ef00b_132",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_466bce6f50aeec33_10",
             "condition_type": "match",
-            "condition_value": "💰 Ver planes y precios CRM"
+            "condition_value": "📋 Solicitar Plan CRM"
         },
         {
-            "id": "edge_crm_menu_ventas",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_menu",
-            "to_block_id": "nuevo_ia_crm_ventas",
+            "id": "edge_0493112827d413b6_232",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_124419bfb775269c_14",
             "condition_type": "match",
-            "condition_value": "📈 Automatización de ventas"
+            "condition_value": "automatizacion"
         },
         {
-            "id": "edge_crm_menu_whatsapp",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_menu",
-            "to_block_id": "nuevo_ia_crm_whatsapp",
+            "id": "edge_04acf8c64a765361_196",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_124419bfb775269c_14",
             "condition_type": "match",
-            "condition_value": "📲 Automatización WhatsApp"
+            "condition_value": "crm"
         },
         {
-            "id": "edge_crm_precios_cotiza",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_precios",
-            "to_block_id": "nuevo_ia_cotizacion",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_crm_ventas_cotiza",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_ventas",
-            "to_block_id": "nuevo_ia_cotizacion",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_crm_whatsapp_cotiza",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_crm_whatsapp",
-            "to_block_id": "nuevo_ia_cotizacion",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_custom_opciones",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_software_custom",
-            "to_block_id": "nuevo_ia_sistema_opciones",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_display_opciones",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_respuesta_display",
-            "to_block_id": "nuevo_ia_respuesta_opciones",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_menu_asesor",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_menu",
-            "to_block_id": "nuevo_ia_asesor",
+            "id": "edge_0535139e478eaec3_218",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
             "condition_type": "match",
-            "condition_value": "👤 Hablar con un asesor"
+            "condition_value": "inicio"
         },
         {
-            "id": "edge_menu_crm",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_menu",
-            "to_block_id": "nuevo_ia_crm_intro",
+            "id": "edge_061b3f6fdb60a3eb_68",
+            "bot_id": "7",
+            "from_block_id": "blk_6ea571d01ff86bcb_30",
+            "to_block_id": "blk_97e2186568d1fc9e_31",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_07c72cf413003a18_174",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
             "condition_type": "match",
-            "condition_value": "⚙️ Automatización CRM"
+            "condition_value": "dulce"
         },
         {
-            "id": "edge_menu_ia",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_menu",
-            "to_block_id": "nuevo_ia_chat_intro",
-            "condition_type": "match",
-            "condition_value": "🤖 Hablar con la IA"
-        },
-        {
-            "id": "edge_menu_postres",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_menu",
-            "to_block_id": "nuevo_ia_postres_intro",
-            "condition_type": "match",
-            "condition_value": "🍰 Postres"
-        },
-        {
-            "id": "edge_menu_soft",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_menu",
-            "to_block_id": "nuevo_ia_software_intro",
-            "condition_type": "match",
-            "condition_value": "💻 Software"
-        },
-        {
-            "id": "edge_necesidad_final",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_cliente_necesidad",
-            "to_block_id": "nuevo_ia_cliente_final",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_nombre_telefono",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_cliente_nombre",
-            "to_block_id": "nuevo_ia_cliente_telefono",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_openai_crm_reply",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_openai_crm",
-            "to_block_id": "nuevo_ia_crm_ia_reply",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_openai_global_display",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_openai_global",
-            "to_block_id": "nuevo_ia_respuesta_display",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_openai_postres_reply",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_openai_postres",
-            "to_block_id": "nuevo_ia_postres_ia_reply",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_openai_soft_ai_reply",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_openai_software",
-            "to_block_id": "nuevo_ia_software_ia_reply",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_postres_cat_opc",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_postres_catalogo",
-            "to_block_id": "nuevo_ia_respuesta_opciones",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_postres_especiales_opc",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_pedidos_especiales",
-            "to_block_id": "nuevo_ia_respuesta_opciones",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_postres_ia_reply_opc",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_postres_ia_reply",
-            "to_block_id": "nuevo_ia_respuesta_opciones",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_postres_intro_menu",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_postres_intro",
-            "to_block_id": "nuevo_ia_postres_menu",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_postres_menu_especiales",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_postres_menu",
-            "to_block_id": "nuevo_ia_pedidos_especiales",
-            "condition_type": "match",
-            "condition_value": "🎁 Pedidos especiales"
-        },
-        {
-            "id": "edge_postres_menu_ia",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_postres_menu",
-            "to_block_id": "nuevo_ia_openai_postres",
-            "condition_type": "match",
-            "condition_value": "🍓 Recomendación con IA"
-        },
-        {
-            "id": "edge_postres_menu_precios",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_postres_menu",
-            "to_block_id": "nuevo_ia_postres_precios",
-            "condition_type": "match",
-            "condition_value": "💰 Ver precios Postres"
-        },
-        {
-            "id": "edge_postres_menu_tortas",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_postres_menu",
-            "to_block_id": "nuevo_ia_tortas",
+            "id": "edge_08cac82433f65ecc_84",
+            "bot_id": "7",
+            "from_block_id": "blk_d9b9c2770f42f294_28",
+            "to_block_id": "blk_f6858a735fcd628f_40",
             "condition_type": "match",
             "condition_value": "🎂 Tortas para eventos"
         },
         {
-            "id": "edge_postres_menu_ver",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_postres_menu",
-            "to_block_id": "nuevo_ia_postres_catalogo",
+            "id": "edge_0cf57c8b8834b446_201",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
             "condition_type": "match",
-            "condition_value": "🍰 Ver postres"
+            "condition_value": "inicio"
         },
         {
-            "id": "edge_postres_precios_opc",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_postres_precios",
-            "to_block_id": "nuevo_ia_respuesta_opciones",
+            "id": "edge_0d908d1b4e71dc41_55",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_88111572bd35f737_21",
             "condition_type": "default",
             "condition_value": null
         },
         {
-            "id": "edge_postres_tortas_opc",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_tortas",
-            "to_block_id": "nuevo_ia_respuesta_opciones",
-            "condition_type": "default",
-            "condition_value": null
+            "id": "edge_0ededbbc73088339_208",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "dulce"
         },
         {
-            "id": "edge_resp_opc_asesor",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_respuesta_opciones",
-            "to_block_id": "nuevo_ia_asesor",
+            "id": "edge_0f14bff8308d34fd_213",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "crm"
+        },
+        {
+            "id": "edge_0f1a2924db6ee275_178",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "app"
+        },
+        {
+            "id": "edge_0f4b142d01be33b1_171",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "torta"
+        },
+        {
+            "id": "edge_0f53c1221c9ca169_69",
+            "bot_id": "7",
+            "from_block_id": "blk_60237386bd6c4ad8_19",
+            "to_block_id": "blk_26989acd94889373_2",
             "condition_type": "match",
             "condition_value": "👤 Hablar con un asesor"
         },
         {
-            "id": "edge_resp_opc_cotiza",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_respuesta_opciones",
-            "to_block_id": "nuevo_ia_cotizacion",
+            "id": "edge_1081378ec576da75_149",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
             "condition_type": "match",
-            "condition_value": "📋 Quiero una cotización"
+            "condition_value": "menu"
         },
         {
-            "id": "edge_resp_opc_menu",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_respuesta_opciones",
-            "to_block_id": "nuevo_ia_menu",
-            "condition_type": "match",
-            "condition_value": "📋 Menú Principal"
+            "id": "edge_111455524207ec64_128",
+            "bot_id": "7",
+            "from_block_id": "blk_14dea4be46ec0035_11",
+            "to_block_id": "blk_f4153ab25f0d5392_52",
+            "condition_type": "default",
+            "condition_value": null
         },
         {
-            "id": "edge_resp_opc_pregunta",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_respuesta_opciones",
-            "to_block_id": "nuevo_ia_chat_intro",
+            "id": "edge_1134b157b77df4be_193",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "web"
+        },
+        {
+            "id": "edge_121e74195bc6e27d_199",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_123a2734b8b8c125_85",
+            "bot_id": "7",
+            "from_block_id": "blk_d9b9c2770f42f294_28",
+            "to_block_id": "blk_787e2ae5b31b634d_25",
+            "condition_type": "match",
+            "condition_value": "🍰 Ver postres"
+        },
+        {
+            "id": "edge_1519682e1250009d_170",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "postre"
+        },
+        {
+            "id": "edge_168d590925d07378_53",
+            "bot_id": "7",
+            "from_block_id": "blk_84f2c778cbc30f7a_1",
+            "to_block_id": "blk_ede6fdf719bdc291_33",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_184f17fc2450c60a_242",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "dulce"
+        },
+        {
+            "id": "edge_19aca81cd53f5df7_108",
+            "bot_id": "7",
+            "from_block_id": "blk_f639f767c1f151af_37",
+            "to_block_id": "blk_9f3ce15f20a46dac_45",
+            "condition_type": "match",
+            "condition_value": "☁️ Mantenimiento Cloud & SSL"
+        },
+        {
+            "id": "edge_1b952bbb48a04125_56",
+            "bot_id": "7",
+            "from_block_id": "blk_229a56115144ab86_5",
+            "to_block_id": "blk_47dee3cfc310e302_4",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_1c2054cfc7518bec_111",
+            "bot_id": "7",
+            "from_block_id": "blk_c019f5fb40653e85_44",
+            "to_block_id": "blk_ede6fdf719bdc291_33",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_1d4bff82a2e2eed7_243",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "software"
+        },
+        {
+            "id": "edge_228230accea15223_165",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_229993fdc64cdca2_186",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_26989acd94889373_2",
+            "condition_type": "match",
+            "condition_value": "asesor"
+        },
+        {
+            "id": "edge_2430a606f3193fb9_110",
+            "bot_id": "7",
+            "from_block_id": "blk_6a4c1c948868904a_43",
+            "to_block_id": "blk_ede6fdf719bdc291_33",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_24dd714832d9adcf_258",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "vuelve"
+        },
+        {
+            "id": "edge_24e6cc6f097db734_259",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "volver"
+        },
+        {
+            "id": "edge_2586b19c453f2510_279",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "vuelve"
+        },
+        {
+            "id": "edge_291598ec930ef634_133",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_a6242e11de4678b0_20",
+            "condition_type": "match",
+            "condition_value": "🤖 Consultar con IA CRM"
+        },
+        {
+            "id": "edge_2a5cf2f3f5b86cdd_57",
+            "bot_id": "7",
+            "from_block_id": "blk_466bce6f50aeec33_10",
+            "to_block_id": "blk_1b0a7aee42e1d920_8",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_2b73dd3d2d36e120_194",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "sistema"
+        },
+        {
+            "id": "edge_2e3b79356be937de_252",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "inicio"
+        },
+        {
+            "id": "edge_2eac9156ffb39d6e_261",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menu"
+        },
+        {
+            "id": "edge_3014de317d18f6e8_207",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "waffle"
+        },
+        {
+            "id": "edge_325648c22022db82_181",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatizacion"
+        },
+        {
+            "id": "edge_3396fd90cc5733ab_146",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatización"
+        },
+        {
+            "id": "edge_33f0639ddc95cfca_124",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_91c4887da4479248_50",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_346d65feff0fbfa5_239",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "torta"
+        },
+        {
+            "id": "edge_375463754ed3eb11_105",
+            "bot_id": "7",
+            "from_block_id": "blk_f639f767c1f151af_37",
+            "to_block_id": "blk_55eb874d8fd52820_42",
+            "condition_type": "match",
+            "condition_value": "🛍️ Tienda Online E-Commerce"
+        },
+        {
+            "id": "edge_37a83d51619f33b9_109",
+            "bot_id": "7",
+            "from_block_id": "blk_55eb874d8fd52820_42",
+            "to_block_id": "blk_ede6fdf719bdc291_33",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_3a4b18027975e776_121",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "🏠 Menú Principal"
+        },
+        {
+            "id": "edge_3e1fde4908d46062_61",
+            "bot_id": "7",
+            "from_block_id": "blk_32d112a769c52530_15",
+            "to_block_id": "blk_5f5c6b46b721d068_12",
+            "condition_type": "match",
+            "condition_value": "👥 Gestión de clientes"
+        },
+        {
+            "id": "edge_3e489655eb8ef21b_184",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "inicio"
+        },
+        {
+            "id": "edge_3fa6337cc534c82c_135",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "🏠 Menú Principal"
+        },
+        {
+            "id": "edge_3fe5807dc9a586aa_254",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_26989acd94889373_2",
+            "condition_type": "match",
+            "condition_value": "asesor"
+        },
+        {
+            "id": "edge_40c28d589c8c9e3a_122",
+            "bot_id": "7",
+            "from_block_id": "blk_40a333e3add6ffce_47",
+            "to_block_id": "blk_4b778d102dad42c5_48",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_423cf59cd2e60e57_173",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "waffle"
+        },
+        {
+            "id": "edge_43ccd8c422dd0a1f_125",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_6450292ff4bac99d_51",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_464fc5dffbc39e7f_262",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "vuelve al inicio"
+        },
+        {
+            "id": "edge_468b5be7123e19df_205",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "torta"
+        },
+        {
+            "id": "edge_4745ee4b9c155e60_187",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "postre"
+        },
+        {
+            "id": "edge_491a3c9e424fc9f4_235",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "inicio"
+        },
+        {
+            "id": "edge_49d4caaaa568119f_78",
+            "bot_id": "7",
+            "from_block_id": "blk_8f0dea2f0bc4bfc8_22",
+            "to_block_id": "blk_1501afb53d5138ab_26",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_4a05399db75c7559_230",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "crm"
+        },
+        {
+            "id": "edge_4da55f64caf49407_281",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_4dcc37344b1a582b_219",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_229a56115144ab86_5",
+            "condition_type": "match",
+            "condition_value": "pregunta"
+        },
+        {
+            "id": "edge_50fd3f0ea31428bf_142",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "web"
+        },
+        {
+            "id": "edge_5148a818575cf8e1_130",
+            "bot_id": "7",
+            "from_block_id": "blk_7162fd66cc880e7a_17",
+            "to_block_id": "blk_f4153ab25f0d5392_52",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_51dba97396b5060b_240",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "crepe"
+        },
+        {
+            "id": "edge_537d703cd1791584_209",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "software"
+        },
+        {
+            "id": "edge_539c2746671dccf9_237",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_26989acd94889373_2",
+            "condition_type": "match",
+            "condition_value": "asesor"
+        },
+        {
+            "id": "edge_54eb02c1bc43460a_73",
+            "bot_id": "7",
+            "from_block_id": "blk_60237386bd6c4ad8_19",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "💻 Software"
+        },
+        {
+            "id": "edge_559981adf95671b9_189",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "crepe"
+        },
+        {
+            "id": "edge_55c7241a7f4f77d6_89",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_229a56115144ab86_5",
             "condition_type": "match",
             "condition_value": "🤖 Hacer otra pregunta a la IA"
         },
         {
-            "id": "edge_sistema_opciones",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_sistema",
-            "to_block_id": "nuevo_ia_sistema_opciones",
+            "id": "edge_575cfd3c9441029d_166",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menu"
+        },
+        {
+            "id": "edge_59ef6e6b0d414299_168",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_229a56115144ab86_5",
+            "condition_type": "match",
+            "condition_value": "pregunta"
+        },
+        {
+            "id": "edge_5abefa76c32e603b_248",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatización"
+        },
+        {
+            "id": "edge_5ac075bb7eeff774_152",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_26989acd94889373_2",
+            "condition_type": "match",
+            "condition_value": "asesor"
+        },
+        {
+            "id": "edge_5acf7e835f5340ac_127",
+            "bot_id": "7",
+            "from_block_id": "blk_693e432b4bea3ac6_16",
+            "to_block_id": "blk_f4153ab25f0d5392_52",
             "condition_type": "default",
             "condition_value": null
         },
         {
-            "id": "edge_soft_ia_reply_opc",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_software_ia_reply",
-            "to_block_id": "nuevo_ia_respuesta_opciones",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_soft_intro_menu",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_software_intro",
-            "to_block_id": "nuevo_ia_software_menu",
-            "condition_type": "default",
-            "condition_value": null
-        },
-        {
-            "id": "edge_soft_menu_app",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_software_menu",
-            "to_block_id": "nuevo_ia_app",
+            "id": "edge_5bd72ff5085ebe22_119",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_d9b9c2770f42f294_28",
             "condition_type": "match",
-            "condition_value": "📱 Aplicación móvil"
+            "condition_value": "🍰 Ver catálogo de postres"
         },
         {
-            "id": "edge_soft_menu_custom",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_software_menu",
-            "to_block_id": "nuevo_ia_software_custom",
-            "condition_type": "match",
-            "condition_value": "🔧 Sistema personalizado"
-        },
-        {
-            "id": "edge_soft_menu_ia",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_software_menu",
-            "to_block_id": "nuevo_ia_openai_software",
-            "condition_type": "match",
-            "condition_value": "💡 Asesoría Software con IA"
-        },
-        {
-            "id": "edge_soft_menu_sistema",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_software_menu",
-            "to_block_id": "nuevo_ia_sistema",
-            "condition_type": "match",
-            "condition_value": "🖥️ Sistema para negocio"
-        },
-        {
-            "id": "edge_soft_menu_web",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_software_menu",
-            "to_block_id": "nuevo_ia_web",
-            "condition_type": "match",
-            "condition_value": "🌐 Página web"
-        },
-        {
-            "id": "edge_soft_opc_cotiza",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_sistema_opciones",
-            "to_block_id": "nuevo_ia_cotizacion",
+            "id": "edge_5c380245842b47bb_98",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_466bce6f50aeec33_10",
             "condition_type": "match",
             "condition_value": "📋 Quiero una cotización"
         },
         {
-            "id": "edge_soft_opc_ia",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_sistema_opciones",
-            "to_block_id": "nuevo_ia_openai_software",
+            "id": "edge_5c7456358691800a_195",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
             "condition_type": "match",
-            "condition_value": "🤖 Preguntar a la IA"
+            "condition_value": "app"
         },
         {
-            "id": "edge_soft_opc_precios",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_sistema_opciones",
-            "to_block_id": "nuevo_ia_software_precios_texto",
+            "id": "edge_5d094cffcdc673ac_134",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_32d112a769c52530_15",
+            "condition_type": "match",
+            "condition_value": "⚙️ Ver otros módulos CRM"
+        },
+        {
+            "id": "edge_5d9a9f4cd7965d81_246",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "app"
+        },
+        {
+            "id": "edge_5e37892003ed8488_123",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_3776d0cd484b40c7_49",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_61ff993901bfab50_118",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_40a333e3add6ffce_47",
+            "condition_type": "match",
+            "condition_value": "🛒 Realizar un pedido"
+        },
+        {
+            "id": "edge_62718b7ae6291b63_169",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_26989acd94889373_2",
+            "condition_type": "match",
+            "condition_value": "asesor"
+        },
+        {
+            "id": "edge_62a12fcdf495560f_241",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "waffle"
+        },
+        {
+            "id": "edge_65523617d22384ca_251",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menu"
+        },
+        {
+            "id": "edge_6555297d53d03b3a_151",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_229a56115144ab86_5",
+            "condition_type": "match",
+            "condition_value": "pregunta"
+        },
+        {
+            "id": "edge_6592c8cbd521012d_198",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatizacion"
+        },
+        {
+            "id": "edge_65e5bd80c526db68_58",
+            "bot_id": "7",
+            "from_block_id": "blk_5a70a84cf6f7aed9_13",
+            "to_block_id": "blk_97e2186568d1fc9e_31",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_6755b8a3f6ad970a_90",
+            "bot_id": "7",
+            "from_block_id": "blk_bd3e73744c0d5fda_32",
+            "to_block_id": "blk_ede6fdf719bdc291_33",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_690cb96e76f9be06_59",
+            "bot_id": "7",
+            "from_block_id": "blk_124419bfb775269c_14",
+            "to_block_id": "blk_32d112a769c52530_15",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_6a06a346f2acd0c2_74",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_28074ec1a72ec8cb_6",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_6bcf1cb698af0cb0_177",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "sistema"
+        },
+        {
+            "id": "edge_6d0d5771aa55ad78_271",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "inicio"
+        },
+        {
+            "id": "edge_6d537982bbe7bff3_204",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "postre"
+        },
+        {
+            "id": "edge_6e23fc6da47790fb_103",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_d7a972eb435991df_7",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_70322b297f392a49_260",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_70bd16fbd2b005b8_183",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menu"
+        },
+        {
+            "id": "edge_720bcf4502d2c00c_266",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "volver"
+        },
+        {
+            "id": "edge_729053f1834750fe_250",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_729a20e42a647e09_234",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menu"
+        },
+        {
+            "id": "edge_7381c1dc620e2f90_160",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "sistema"
+        },
+        {
+            "id": "edge_747825d61c2b5792_139",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "waffle"
+        },
+        {
+            "id": "edge_76b443a6865eb092_238",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "postre"
+        },
+        {
+            "id": "edge_7bf1cc91d94cdceb_190",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "waffle"
+        },
+        {
+            "id": "edge_7c31500de7e99c94_236",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_229a56115144ab86_5",
+            "condition_type": "match",
+            "condition_value": "pregunta"
+        },
+        {
+            "id": "edge_7e8086bc14b322b9_93",
+            "bot_id": "7",
+            "from_block_id": "blk_f639f767c1f151af_37",
+            "to_block_id": "blk_84f2c778cbc30f7a_1",
+            "condition_type": "match",
+            "condition_value": "📱 Aplicación móvil"
+        },
+        {
+            "id": "edge_7ede3c6e5a72ff45_81",
+            "bot_id": "7",
+            "from_block_id": "blk_d9b9c2770f42f294_28",
+            "to_block_id": "blk_4b52ca4843da8e56_24",
+            "condition_type": "match",
+            "condition_value": "🎁 Pedidos especiales"
+        },
+        {
+            "id": "edge_834224bc3a370b05_164",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatizacion"
+        },
+        {
+            "id": "edge_84a1e350887d2e17_150",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "inicio"
+        },
+        {
+            "id": "edge_86c7747d916b2785_106",
+            "bot_id": "7",
+            "from_block_id": "blk_f639f767c1f151af_37",
+            "to_block_id": "blk_6a4c1c948868904a_43",
+            "condition_type": "match",
+            "condition_value": "🤖 Chatbot IA WhatsApp"
+        },
+        {
+            "id": "edge_87d71262b932aa61_131",
+            "bot_id": "7",
+            "from_block_id": "blk_88e3ae184f539f42_18",
+            "to_block_id": "blk_f4153ab25f0d5392_52",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_88351d78f56bf640_143",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "sistema"
+        },
+        {
+            "id": "edge_8a96c69162b072e6_257",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "inicio"
+        },
+        {
+            "id": "edge_8a9d54bf4819e14c_275",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menu"
+        },
+        {
+            "id": "edge_8aaac7c860172b9c_60",
+            "bot_id": "7",
+            "from_block_id": "blk_32d112a769c52530_15",
+            "to_block_id": "blk_14dea4be46ec0035_11",
+            "condition_type": "match",
+            "condition_value": "💬 Atención al cliente"
+        },
+        {
+            "id": "edge_8b2fbbf2f2c61b51_273",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "volver"
+        },
+        {
+            "id": "edge_8e8e3f6b6476eb23_107",
+            "bot_id": "7",
+            "from_block_id": "blk_f639f767c1f151af_37",
+            "to_block_id": "blk_c019f5fb40653e85_44",
+            "condition_type": "match",
+            "condition_value": "📊 Dashboard & Analytics BI"
+        },
+        {
+            "id": "edge_900a9bd925740f35_153",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "postre"
+        },
+        {
+            "id": "edge_90d82cd693190ae4_100",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_dc333e9609f5c901_38",
             "condition_type": "match",
             "condition_value": "💰 Ver precios Software"
         },
         {
-            "id": "edge_soft_opc_volver",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_sistema_opciones",
-            "to_block_id": "nuevo_ia_menu",
+            "id": "edge_91385b3c8ab91162_154",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "torta"
+        },
+        {
+            "id": "edge_913b1a979ec42383_71",
+            "bot_id": "7",
+            "from_block_id": "blk_60237386bd6c4ad8_19",
+            "to_block_id": "blk_229a56115144ab86_5",
+            "condition_type": "match",
+            "condition_value": "🤖 Hablar con la IA"
+        },
+        {
+            "id": "edge_91837ec0352cea04_265",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "vuelve"
+        },
+        {
+            "id": "edge_929a141d6b1939bd_282",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menu"
+        },
+        {
+            "id": "edge_93d81217893362d8_101",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
             "condition_type": "match",
             "condition_value": "🔙 Volver al Menú"
         },
         {
-            "id": "edge_soft_precios_cotiza",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_software_precios_texto",
-            "to_block_id": "nuevo_ia_cotizacion",
+            "id": "edge_9477152218809b69_67",
+            "bot_id": "7",
+            "from_block_id": "blk_be2dac1d6acfb7a3_34",
+            "to_block_id": "blk_ede6fdf719bdc291_33",
             "condition_type": "default",
             "condition_value": null
         },
         {
-            "id": "edge_start_bienvenida",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_start",
-            "to_block_id": "nuevo_ia_bienvenida",
+            "id": "edge_9656433b9cdfd39e_216",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_96e7279706a7fd18_141",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "software"
+        },
+        {
+            "id": "edge_9733a599ba61663b_206",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "crepe"
+        },
+        {
+            "id": "edge_97f0e22085a357fe_155",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "crepe"
+        },
+        {
+            "id": "edge_97f8bf4043df51ad_192",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "software"
+        },
+        {
+            "id": "edge_998b3e82c644b614_224",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "waffle"
+        },
+        {
+            "id": "edge_99b199ed0b6a0bb0_215",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatizacion"
+        },
+        {
+            "id": "edge_9cdc3e3d44243ec6_214",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatización"
+        },
+        {
+            "id": "edge_9d62f9f232c6c57b_83",
+            "bot_id": "7",
+            "from_block_id": "blk_d9b9c2770f42f294_28",
+            "to_block_id": "blk_06b6bdf4e742f67f_29",
+            "condition_type": "match",
+            "condition_value": "💰 Ver precios Postres"
+        },
+        {
+            "id": "edge_9d6baaf1e342af89_72",
+            "bot_id": "7",
+            "from_block_id": "blk_60237386bd6c4ad8_19",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "🍰 Postres"
+        },
+        {
+            "id": "edge_9df91b2a583e67ab_145",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "crm"
+        },
+        {
+            "id": "edge_9f5693923953725c_229",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "app"
+        },
+        {
+            "id": "edge_9fcf391066c9c56a_96",
+            "bot_id": "7",
+            "from_block_id": "blk_f639f767c1f151af_37",
+            "to_block_id": "blk_bd3e73744c0d5fda_32",
+            "condition_type": "match",
+            "condition_value": "🖥️ Sistema para negocio"
+        },
+        {
+            "id": "edge_a0030c995763f520_91",
+            "bot_id": "7",
+            "from_block_id": "blk_49801a291b734b79_35",
+            "to_block_id": "blk_97e2186568d1fc9e_31",
             "condition_type": "default",
             "condition_value": null
         },
         {
-            "id": "edge_telefono_necesidad",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_cliente_telefono",
-            "to_block_id": "nuevo_ia_cliente_necesidad",
+            "id": "edge_a0bf847dc692297c_247",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "crm"
+        },
+        {
+            "id": "edge_a0cc0465e16546b2_102",
+            "bot_id": "7",
+            "from_block_id": "blk_68c7792ce84fcc47_39",
+            "to_block_id": "blk_248476f850b28648_3",
             "condition_type": "default",
             "condition_value": null
         },
         {
-            "id": "edge_web_opciones",
-            "bot_id": "6",
-            "from_block_id": "nuevo_ia_web",
-            "to_block_id": "nuevo_ia_sistema_opciones",
+            "id": "edge_a13ad95cc9edc0db_114",
+            "bot_id": "7",
+            "from_block_id": "blk_787e2ae5b31b634d_25",
+            "to_block_id": "blk_952106834c0db589_46",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_a22010905364cb0a_99",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_0444af23782e0460_23",
+            "condition_type": "match",
+            "condition_value": "🤖 Preguntar a la IA"
+        },
+        {
+            "id": "edge_a6766f4da6dd6a8c_231",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatización"
+        },
+        {
+            "id": "edge_a94348c80d4eadd4_245",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "sistema"
+        },
+        {
+            "id": "edge_a98f9042389318c7_211",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "sistema"
+        },
+        {
+            "id": "edge_ab2b0306baa958b7_270",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "volver al inicio"
+        },
+        {
+            "id": "edge_ada7e50b94fb4883_197",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatización"
+        },
+        {
+            "id": "edge_ae9d9d3826da6a8f_92",
+            "bot_id": "7",
+            "from_block_id": "blk_45e03eaf8e81e877_36",
+            "to_block_id": "blk_f639f767c1f151af_37",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_aea2c4ec62dfe181_280",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "volver"
+        },
+        {
+            "id": "edge_af289445cad45635_167",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "inicio"
+        },
+        {
+            "id": "edge_b49a12b8c058f945_161",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "app"
+        },
+        {
+            "id": "edge_b50cb4dcf1156a8e_158",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "software"
+        },
+        {
+            "id": "edge_b54423e059d2ef4b_182",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_b5535f8bce215f07_75",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_67d114525dabe93e_9",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_b74f322a6fb5b727_228",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "sistema"
+        },
+        {
+            "id": "edge_b7e37db175465180_104",
+            "bot_id": "7",
+            "from_block_id": "blk_c941a2b83348ed08_41",
+            "to_block_id": "blk_ede6fdf719bdc291_33",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_b8acbb7854f58b8d_147",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatizacion"
+        },
+        {
+            "id": "edge_b902a32398257a5b_63",
+            "bot_id": "7",
+            "from_block_id": "blk_32d112a769c52530_15",
+            "to_block_id": "blk_a6242e11de4678b0_20",
+            "condition_type": "match",
+            "condition_value": "🤖 Automatización con IA"
+        },
+        {
+            "id": "edge_b9ff4f9409d4e3ee_217",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menu"
+        },
+        {
+            "id": "edge_bab82eac39d689ab_268",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menu"
+        },
+        {
+            "id": "edge_bb868c55a538be7e_126",
+            "bot_id": "7",
+            "from_block_id": "blk_dc333e9609f5c901_38",
+            "to_block_id": "blk_ede6fdf719bdc291_33",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_bf28169ba624ebc7_94",
+            "bot_id": "7",
+            "from_block_id": "blk_f639f767c1f151af_37",
+            "to_block_id": "blk_be2dac1d6acfb7a3_34",
+            "condition_type": "match",
+            "condition_value": "🔧 Sistema personalizado"
+        },
+        {
+            "id": "edge_c1ed6299504aa039_129",
+            "bot_id": "7",
+            "from_block_id": "blk_5f5c6b46b721d068_12",
+            "to_block_id": "blk_f4153ab25f0d5392_52",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_c28b45dd806b39ed_148",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_c2eb1234db82dcb2_220",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_26989acd94889373_2",
+            "condition_type": "match",
+            "condition_value": "asesor"
+        },
+        {
+            "id": "edge_c3595ad5441b0323_222",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "torta"
+        },
+        {
+            "id": "edge_c3724859d316c47c_88",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "📋 Menú Principal"
+        },
+        {
+            "id": "edge_c3c50f91c0d20452_267",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_c52cf9cbe21b65f2_54",
+            "bot_id": "7",
+            "from_block_id": "blk_248476f850b28648_3",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_c5576b0af2c83753_65",
+            "bot_id": "7",
+            "from_block_id": "blk_32d112a769c52530_15",
+            "to_block_id": "blk_7162fd66cc880e7a_17",
+            "condition_type": "match",
+            "condition_value": "📈 Automatización de ventas"
+        },
+        {
+            "id": "edge_c920d1cdf4fb0b65_256",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "volver al inicio"
+        },
+        {
+            "id": "edge_c9d4d9f1ae7ecd18_200",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menu"
+        },
+        {
+            "id": "edge_ca091324c28480b4_162",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "crm"
+        },
+        {
+            "id": "edge_ca0947458d08d3de_244",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "web"
+        },
+        {
+            "id": "edge_cca8d779e3328072_62",
+            "bot_id": "7",
+            "from_block_id": "blk_32d112a769c52530_15",
+            "to_block_id": "blk_a6242e11de4678b0_20",
+            "condition_type": "match",
+            "condition_value": "❓ Asesoría CRM con IA"
+        },
+        {
+            "id": "edge_cdb140e6a18c72b8_255",
+            "bot_id": "7",
+            "from_block_id": "blk_ede6fdf719bdc291_33",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "vuelve al inicio"
+        },
+        {
+            "id": "edge_cdbcbf94b665a7b9_116",
+            "bot_id": "7",
+            "from_block_id": "blk_4b52ca4843da8e56_24",
+            "to_block_id": "blk_952106834c0db589_46",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_cddc1d88a52cd4b0_112",
+            "bot_id": "7",
+            "from_block_id": "blk_9f3ce15f20a46dac_45",
+            "to_block_id": "blk_ede6fdf719bdc291_33",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_cddcdbbcfe7d7693_156",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "waffle"
+        },
+        {
+            "id": "edge_cdf3f6e881cfb884_223",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "crepe"
+        },
+        {
+            "id": "edge_ce95a394b893ec55_97",
+            "bot_id": "7",
+            "from_block_id": "blk_f639f767c1f151af_37",
+            "to_block_id": "blk_c941a2b83348ed08_41",
+            "condition_type": "match",
+            "condition_value": "🌐 Página web"
+        },
+        {
+            "id": "edge_cf9bce4c68bd702c_136",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "postre"
+        },
+        {
+            "id": "edge_d082814412c06759_157",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "dulce"
+        },
+        {
+            "id": "edge_d0a1b08574c1c788_188",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "torta"
+        },
+        {
+            "id": "edge_d0d26103e8b0c48c_226",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "software"
+        },
+        {
+            "id": "edge_d41dca520e8a298f_203",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_26989acd94889373_2",
+            "condition_type": "match",
+            "condition_value": "asesor"
+        },
+        {
+            "id": "edge_d665a15a5afc9c39_263",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "volver al inicio"
+        },
+        {
+            "id": "edge_d672a8a08f0be6de_233",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_d6bda4c76ffc052a_144",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "app"
+        },
+        {
+            "id": "edge_d7fc15a527e1bbdb_86",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_26989acd94889373_2",
+            "condition_type": "match",
+            "condition_value": "👤 Hablar con un asesor"
+        },
+        {
+            "id": "edge_d8621cb17bce7e2e_113",
+            "bot_id": "7",
+            "from_block_id": "blk_06b6bdf4e742f67f_29",
+            "to_block_id": "blk_952106834c0db589_46",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_d8f4a4d1821dc09a_274",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "menú"
+        },
+        {
+            "id": "edge_dae8a6361627ab0d_77",
+            "bot_id": "7",
+            "from_block_id": "blk_88111572bd35f737_21",
+            "to_block_id": "blk_6ea571d01ff86bcb_30",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_daeba18c0586613d_80",
+            "bot_id": "7",
+            "from_block_id": "blk_2b8ec65eb4b29384_27",
+            "to_block_id": "blk_d9b9c2770f42f294_28",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_db14fd496a4052ca_82",
+            "bot_id": "7",
+            "from_block_id": "blk_d9b9c2770f42f294_28",
+            "to_block_id": "blk_8f0dea2f0bc4bfc8_22",
+            "condition_type": "match",
+            "condition_value": "🍓 Recomendación con IA"
+        },
+        {
+            "id": "edge_db4f6c4f95a1e0d7_210",
+            "bot_id": "7",
+            "from_block_id": "blk_4b778d102dad42c5_48",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "web"
+        },
+        {
+            "id": "edge_dbee24869169fdd7_140",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "dulce"
+        },
+        {
+            "id": "edge_dd9c5a18dc78124e_137",
+            "bot_id": "7",
+            "from_block_id": "blk_47dee3cfc310e302_4",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "torta"
+        },
+        {
+            "id": "edge_de75ef51a988701b_159",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "web"
+        },
+        {
+            "id": "edge_df056147119136a8_185",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_229a56115144ab86_5",
+            "condition_type": "match",
+            "condition_value": "pregunta"
+        },
+        {
+            "id": "edge_df2df860d754d5b4_276",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "vuelve al inicio"
+        },
+        {
+            "id": "edge_e24e81b5fe8c7e86_277",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "volver al inicio"
+        },
+        {
+            "id": "edge_e45ad8344e24ac1a_95",
+            "bot_id": "7",
+            "from_block_id": "blk_f639f767c1f151af_37",
+            "to_block_id": "blk_0444af23782e0460_23",
+            "condition_type": "match",
+            "condition_value": "💡 Asesoría Software con IA"
+        },
+        {
+            "id": "edge_e4c3331c53d49a77_64",
+            "bot_id": "7",
+            "from_block_id": "blk_32d112a769c52530_15",
+            "to_block_id": "blk_693e432b4bea3ac6_16",
+            "condition_type": "match",
+            "condition_value": "💰 Ver planes y precios CRM"
+        },
+        {
+            "id": "edge_e709f5f2ed1c5a57_179",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "crm"
+        },
+        {
+            "id": "edge_e753a8b18dc5f541_172",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "crepe"
+        },
+        {
+            "id": "edge_e778db742875aee5_227",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "web"
+        },
+        {
+            "id": "edge_e7a0385a049a296e_66",
+            "bot_id": "7",
+            "from_block_id": "blk_32d112a769c52530_15",
+            "to_block_id": "blk_88e3ae184f539f42_18",
+            "condition_type": "match",
+            "condition_value": "📲 Automatización WhatsApp"
+        },
+        {
+            "id": "edge_f025e2a1b019f029_76",
+            "bot_id": "7",
+            "from_block_id": "blk_a6242e11de4678b0_20",
+            "to_block_id": "blk_5a70a84cf6f7aed9_13",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_f23b584b0e1a61f8_264",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "inicio"
+        },
+        {
+            "id": "edge_f243b110ec8b0839_115",
+            "bot_id": "7",
+            "from_block_id": "blk_f6858a735fcd628f_40",
+            "to_block_id": "blk_952106834c0db589_46",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_f2b248421ebbebe5_120",
+            "bot_id": "7",
+            "from_block_id": "blk_952106834c0db589_46",
+            "to_block_id": "blk_8f0dea2f0bc4bfc8_22",
+            "condition_type": "match",
+            "condition_value": "🍓 Recomendación con IA"
+        },
+        {
+            "id": "edge_f3ebe7bda0d7a5c3_70",
+            "bot_id": "7",
+            "from_block_id": "blk_60237386bd6c4ad8_19",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "⚙️ Automatización CRM"
+        },
+        {
+            "id": "edge_f40d419184232010_163",
+            "bot_id": "7",
+            "from_block_id": "blk_1b0a7aee42e1d920_8",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatización"
+        },
+        {
+            "id": "edge_f5a3def0f38eb3b0_176",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "web"
+        },
+        {
+            "id": "edge_f5f5a00f8f706076_269",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "vuelve al inicio"
+        },
+        {
+            "id": "edge_f5faa762c89b7084_191",
+            "bot_id": "7",
+            "from_block_id": "blk_d7a972eb435991df_7",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "dulce"
+        },
+        {
+            "id": "edge_f62f61e938950be5_79",
+            "bot_id": "7",
+            "from_block_id": "blk_0444af23782e0460_23",
+            "to_block_id": "blk_49801a291b734b79_35",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_f6f1add38a5414dd_272",
+            "bot_id": "7",
+            "from_block_id": "blk_f4153ab25f0d5392_52",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "vuelve"
+        },
+        {
+            "id": "edge_f9170e04efdc7d61_249",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatizacion"
+        },
+        {
+            "id": "edge_f9506320d9879acd_175",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_45e03eaf8e81e877_36",
+            "condition_type": "match",
+            "condition_value": "software"
+        },
+        {
+            "id": "edge_fa0b5de2bb4944ba_180",
+            "bot_id": "7",
+            "from_block_id": "blk_67d114525dabe93e_9",
+            "to_block_id": "blk_124419bfb775269c_14",
+            "condition_type": "match",
+            "condition_value": "automatización"
+        },
+        {
+            "id": "edge_fa4a079a43d2b5de_278",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_60237386bd6c4ad8_19",
+            "condition_type": "match",
+            "condition_value": "inicio"
+        },
+        {
+            "id": "edge_fc261f44180b538a_87",
+            "bot_id": "7",
+            "from_block_id": "blk_97e2186568d1fc9e_31",
+            "to_block_id": "blk_466bce6f50aeec33_10",
+            "condition_type": "match",
+            "condition_value": "📋 Quiero una cotización"
+        },
+        {
+            "id": "edge_fc7e40af623386c3_253",
+            "bot_id": "7",
+            "from_block_id": "blk_91c4887da4479248_50",
+            "to_block_id": "blk_229a56115144ab86_5",
+            "condition_type": "match",
+            "condition_value": "pregunta"
+        },
+        {
+            "id": "edge_fe54a092205c62f9_225",
+            "bot_id": "7",
+            "from_block_id": "blk_3776d0cd484b40c7_49",
+            "to_block_id": "blk_2b8ec65eb4b29384_27",
+            "condition_type": "match",
+            "condition_value": "dulce"
+        },
+        {
+            "id": "edge_ff8e49f0e1393ee1_117",
+            "bot_id": "7",
+            "from_block_id": "blk_1501afb53d5138ab_26",
+            "to_block_id": "blk_952106834c0db589_46",
             "condition_type": "default",
             "condition_value": null
         }

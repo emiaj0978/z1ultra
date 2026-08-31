@@ -1,0 +1,895 @@
+{
+    "meta": {
+        "name": "Asistente Virtual IA",
+        "description": "Bot Integral con OpenAI, Resp. IA, Menús de Lista Interactivos y Detección Universal de Consultas por Categoría",
+        "keywords": "asistente,ia,bot,menu,ayuda,precios,empezar,hola,info",
+        "version": "3.0",
+        "exported_at": "2026-08-29 15:49:56"
+    },
+    "blocks": [
+        {
+            "id": "nuevo_ia_ai_reply_global",
+            "bot_id": "6",
+            "type": "ai_reply",
+            "data": "{\"uid\":\"nuevo_ia_ai_reply_global\",\"system_prompt\":\"Eres el Asistente Inteligente de Z1ULTRA. Brinda respuestas claras, detalladas y orientadas a satisfacer las dudas del cliente.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
+            "pos_x": "1850",
+            "pos_y": "1250",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_app",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_app\",\"text\":\"📱 *Aplicación Móvil*\\n\\nDesarrollo de apps nativas o híbridas para Android e iOS con panel de administración web.\\n\\n💰 *Precio:* Desde {{precio_app}} (según funcionalidades)\\n\\n_Incluye publicación en tiendas y soporte inicial._\"}",
+            "pos_x": "1550",
+            "pos_y": "100",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_asesor",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_asesor\",\"text\":\"👤 *Atención Personalizada*\\n\\nUn asesor de nuestro equipo se pondrá en contacto contigo a la brevedad.\\n\\nSi deseas adelantar detalles de tu solicitud, puedes escribirnos directamente por este chat. ¡Muchas gracias por tu preferencia! 🙌\"}",
+            "pos_x": "950",
+            "pos_y": "1500",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_bienvenida",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_bienvenida\",\"text\":\"👋 ¡Hola! Bienvenido\/a.\\n\\nSomos un equipo dedicado a crear *soluciones digitales, automatización para negocios y productos especiales*.\\n\\nEstamos aquí para ayudarte a encontrar lo que necesitas de una manera rápida y sencilla. 🤖✨\"}",
+            "pos_x": "350",
+            "pos_y": "300",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_chat_input",
+            "bot_id": "6",
+            "type": "input_text",
+            "data": "{\"uid\":\"nuevo_ia_chat_input\",\"question\":\"Escribe tu pregunta o duda aquí:\",\"variable\":\"user_query\"}",
+            "pos_x": "1250",
+            "pos_y": "1250",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_chat_intro",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_chat_intro\",\"text\":\"🤖 *Asistente Inteligente con OpenAI*\\n\\nPuedes hacerme cualquier pregunta sobre nuestros servicios de *Software*, planes de *CRM* o catálogo de *Postres*.\\n\\nEscribe tu consulta a continuación:\"}",
+            "pos_x": "950",
+            "pos_y": "1250",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_cliente_final",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_cliente_final\",\"text\":\"✅ *¡Solicitud Recibida con Éxito!*\\n\\n*Resumen:*\\n• *Cliente:* {{nombre_cliente}}\\n• *Teléfono:* {{telefono_cliente}}\\n• *Requerimiento:* {{necesidad_cliente}}\\n\\nUn asesor revisará tus requerimientos y te contactará con la propuesta detallada. ¡Gracias por confiar en nosotros! 🚀\"}",
+            "pos_x": "3950",
+            "pos_y": "300",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_cliente_necesidad",
+            "bot_id": "6",
+            "type": "input_text",
+            "data": "{\"uid\":\"nuevo_ia_cliente_necesidad\",\"question\":\"📝 Describe brevemente lo que necesitas (tipo de software, plan de CRM o pedido de postres):\",\"variable\":\"necesidad_cliente\"}",
+            "pos_x": "3650",
+            "pos_y": "300",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_cliente_nombre",
+            "bot_id": "6",
+            "type": "input_text",
+            "data": "{\"uid\":\"nuevo_ia_cliente_nombre\",\"question\":\"¡Perfecto! 😊\\n\\nPara continuar, ¿cuál es tu nombre?\",\"variable\":\"nombre_cliente\"}",
+            "pos_x": "3050",
+            "pos_y": "300",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_cliente_telefono",
+            "bot_id": "6",
+            "type": "input_phone",
+            "data": "{\"uid\":\"nuevo_ia_cliente_telefono\",\"question\":\"📱 Ahora indícanos tu número de teléfono de contacto:\",\"variable\":\"telefono_cliente\"}",
+            "pos_x": "3350",
+            "pos_y": "300",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_cotizacion",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_cotizacion\",\"text\":\"📋 *Solicitud de Cotización Personalizada*\\n\\nPara preparar tu propuesta a medida, te solicitaremos unos breves datos.\"}",
+            "pos_x": "2750",
+            "pos_y": "300",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_crm_atencion",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_atencion\",\"text\":\"💬 *Atención al Cliente Automatizada*\\n\\nRespuestas automáticas instantáneas las 24 horas del día, menús interactivos y derivación inteligente a asesores humanos.\"}",
+            "pos_x": "1550",
+            "pos_y": "400",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_crm_clientes",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_clientes\",\"text\":\"👥 *Gestión de Clientes y Contactos*\\n\\nHistorial completo de conversaciones, etiquetas personalizadas, segmentación por intereses y control de estados de clientes.\"}",
+            "pos_x": "1550",
+            "pos_y": "600",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_crm_ia_reply",
+            "bot_id": "6",
+            "type": "ai_reply",
+            "data": "{\"uid\":\"nuevo_ia_crm_ia_reply\",\"system_prompt\":\"Eres un consultor de automatización comercial. Ayuda al cliente a diseñar su flujo de ventas y atención por WhatsApp.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
+            "pos_x": "2150",
+            "pos_y": "450",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_crm_intro",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_intro\",\"text\":\"⚙️ *Automatización CRM & WhatsApp*\\n\\nCentraliza tus canales de atención, automatiza respuestas, gestiona embudos de venta y conecta agentes de IA 24\/7.\\n\\n¿Qué módulo o plan te gustaría explorar?\"}",
+            "pos_x": "950",
+            "pos_y": "350",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_crm_menu",
+            "bot_id": "6",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_crm_menu\",\"title\":\"Automatización CRM\",\"text\":\"Selecciona una opción de CRM:\",\"button_text\":\"Ver Opciones CRM\",\"footer\":\"Módulos de automatización\",\"sections\":\"Módulos y Planes CRM|💰 Ver planes y precios CRM::Tarifas mensuales, 💬 Atención al cliente::Soporte automatizado 24\/7, 📲 Automatización WhatsApp::Flujos y respuestas rápidas, 👥 Gestión de clientes::Base de datos y contactos, 📈 Automatización de ventas::Embudos y seguimiento, 🤖 Automatización con IA::Agentes inteligentes integrados, ❓ Asesoría CRM con IA::Consultar con la IA sobre CRM\"}",
+            "pos_x": "1250",
+            "pos_y": "350",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_crm_precios",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_precios\",\"text\":\"⚙️ *Planes y Tarifas - Automatización CRM:*\\n\\n• 📦 *Plan Básico:* {{precio_crm_basico}} (Respuestas automáticas, gestión de contactos)\\n• 🚀 *Plan Estándar:* {{precio_crm_estandar}} (Flujos avanzados, embudos de venta y WhatsApp multiagente)\\n• 👑 *Plan Avanzado:* {{precio_crm_avanzado}} (Automatización total con IA, integración CRM y reportes)\\n\\n_Todos los planes incluyen soporte y configuración inicial._\"}",
+            "pos_x": "1550",
+            "pos_y": "300",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_crm_ventas",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_ventas\",\"text\":\"📈 *Automatización de Ventas y Embudos*\\n\\nSeguimiento automático de cotizaciones pendientes, recuperación de prospectos y aumento de tasa de cierre.\"}",
+            "pos_x": "1550",
+            "pos_y": "700",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_crm_whatsapp",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_crm_whatsapp\",\"text\":\"📲 *Automatización de WhatsApp*\\n\\nConexión con la API de WhatsApp, envío de mensajes masivos autorizados, recordatorios automáticos y sincronización con tu base de datos.\"}",
+            "pos_x": "1550",
+            "pos_y": "500",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_menu",
+            "bot_id": "6",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_menu\",\"title\":\"Menú Principal\",\"text\":\"¿Qué estás buscando? Selecciona una opción del menú:\",\"button_text\":\"Ver Menú\",\"footer\":\"Selecciona una opción para continuar\",\"sections\":\"Servicios Disponibles|💻 Software::Desarrollo de software y web, ⚙️ Automatización CRM::Automatización y WhatsApp, 🍰 Postres::Catálogo de postres y tortas, 🤖 Hablar con la IA::Asistente inteligente con OpenAI, 👤 Hablar con un asesor::Atención personalizada\"}",
+            "pos_x": "650",
+            "pos_y": "300",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_openai_crm",
+            "bot_id": "6",
+            "type": "intg_openai",
+            "data": "{\"uid\":\"nuevo_ia_openai_crm\",\"system_prompt\":\"Eres el Especialista en Automatización CRM y WhatsApp de Z1ULTRA. Explica los beneficios de los planes CRM: Básico ($29\/mes), Estándar ($59\/mes), Avanzado ($99\/mes). IMPORTANTE: No menciones Software ni Postres si el usuario pregunta sobre CRM.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
+            "pos_x": "1850",
+            "pos_y": "450",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_openai_global",
+            "bot_id": "6",
+            "type": "intg_openai",
+            "data": "{\"uid\":\"nuevo_ia_openai_global\",\"system_prompt\":\"Eres el Asistente Virtual Inteligente de Z1ULTRA. Responde con amabilidad, emojis y tono profesional. Sigue estrictamente la regla de categorización: si preguntan por Software, responde SOLO software; si por CRM, SOLO CRM; si por Postres, SOLO postres.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
+            "pos_x": "1550",
+            "pos_y": "1250",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_openai_postres",
+            "bot_id": "6",
+            "type": "intg_openai",
+            "data": "{\"uid\":\"nuevo_ia_openai_postres\",\"system_prompt\":\"Eres el Chef Repostero de Z1ULTRA. Recomienda combinaciones deliciosas de crepes, waffles, frappés y tortas. Precios: Crepes $12-$18, Bebidas $10-$15, Waffles $14-$22, Tortas $35-$65. IMPORTANTE: No menciones Software ni CRM si el cliente pregunta por postres.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
+            "pos_x": "1850",
+            "pos_y": "850",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_openai_software",
+            "bot_id": "6",
+            "type": "intg_openai",
+            "data": "{\"uid\":\"nuevo_ia_openai_software\",\"system_prompt\":\"Eres el Arquitecto de Software de Z1ULTRA. Responde de forma técnica pero accesible sobre desarrollo de software, páginas web, apps y sistemas para negocios. Precios: Sistema desde $350 USD, Web desde $150 USD, App desde $500 USD. IMPORTANTE: No menciones CRM ni Postres si el usuario pregunta por software.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":\"0.7\",\"max_tokens\":\"500\",\"variable\":\"respuesta_openai\"}",
+            "pos_x": "2150",
+            "pos_y": "100",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_pedidos_especiales",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_pedidos_especiales\",\"text\":\"🎁 *Pedidos Especiales y Mesas de Dulces*\\n\\nArmamos paquetes para eventos con mini postres, crepes en vivo y mesas temáticas.\\n\\n_Indícanos la fecha y cantidad de invitados para coordinar._\"}",
+            "pos_x": "1550",
+            "pos_y": "1000",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_postres_catalogo",
+            "bot_id": "6",
+            "type": "cards",
+            "data": "{\"uid\":\"nuevo_ia_postres_catalogo\",\"cards_data\":\"🥞 Crepes Dulces y Salados|Desde $12.00 USD. Variedad de frutas, nutella y queso.\\n☕ Frappés y Bebidas Frías|Desde $10.00 USD. Café, chocolate y frutas naturales.\\n🧇 Waffles Artesanales|Desde $14.00 USD. Masa crujiente con toppings gourmet.\\n🎂 Tortas para Ocasiones|Desde $35.00 USD. Chocolate, vainilla, red velvet y personalizadas.\"}",
+            "pos_x": "1550",
+            "pos_y": "800",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_postres_ia_reply",
+            "bot_id": "6",
+            "type": "ai_reply",
+            "data": "{\"uid\":\"nuevo_ia_postres_ia_reply\",\"system_prompt\":\"Eres un barista y asesor gastronómico apasionado por los postres. Sugiere combinaciones exquisitas y resuelve dudas sobre ingredientes.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
+            "pos_x": "2150",
+            "pos_y": "850",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_postres_intro",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_postres_intro\",\"text\":\"🍰 *Postres y Delicias Artesanales*\\n\\nDisfruta de nuestros postres preparados al momento con ingredientes de primera calidad.\\n\\n¿Qué delicia se te antoja hoy?\"}",
+            "pos_x": "950",
+            "pos_y": "800",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_postres_menu",
+            "bot_id": "6",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_postres_menu\",\"title\":\"Postres y Delicias\",\"text\":\"Selecciona una opción de postres:\",\"button_text\":\"Ver Catálogo\",\"footer\":\"Delicias artesanales\",\"sections\":\"Catálogo de Postres|🍰 Ver postres::Crepes, waffles y especialidades, 🎂 Tortas para eventos::Tortas temáticas y personalizadas, 🎁 Pedidos especiales::Eventos y fechas especiales, 💰 Ver precios Postres::Lista de tarifas de la carta, 🍓 Recomendación con IA::Sugerencia de postre según tus gustos\"}",
+            "pos_x": "1250",
+            "pos_y": "800",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_postres_precios",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_postres_precios\",\"text\":\"🍰 *Lista de Precios - Postres y Delicias:*\\n\\n• 🥞 *Crepes dulces y salados:* $12.00 - $18.00 USD\\n• ☕ *Frappés y Bebidas:* $10.00 - $15.00 USD\\n• 🧇 *Waffles artesanales:* $14.00 - $22.00 USD\\n• 🎂 *Tortas personalizadas:* $35.00 - $65.00 USD\\n• 🎁 *Mesas temáticas:* Cotización por evento\"}",
+            "pos_x": "1550",
+            "pos_y": "1100",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_respuesta_display",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_respuesta_display\",\"text\":\"🤖 *Respuesta del Asistente:*\\n\\n{{respuesta_openai}}\"}",
+            "pos_x": "2150",
+            "pos_y": "1250",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_respuesta_opciones",
+            "bot_id": "6",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_respuesta_opciones\",\"title\":\"Siguientes Pasos\",\"text\":\"¿Deseas realizar otra consulta o continuar con alguna opción?\",\"button_text\":\"Opciones\",\"footer\":\"Elige cómo deseas continuar\",\"sections\":\"Navegación y Acciones|📋 Menú Principal::Volver al menú de inicio, 📋 Quiero una cotización::Solicitar presupuesto a medida, 🤖 Hacer otra pregunta a la IA::Escribir otra consulta, 👤 Hablar con un asesor::Atención humana directa\"}",
+            "pos_x": "2450",
+            "pos_y": "1250",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_sistema",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_sistema\",\"text\":\"🖥️ *Sistema para negocio*\\n\\nPlataforma integral para gestionar ventas, inventario, clientes, cuentas por cobrar, facturación y reportes en tiempo real.\\n\\n💰 *Precio:* Desde {{precio_sistema}} (según módulos requeridos)\\n\\n_El precio varía según el alcance y usuarios necesarios._\"}",
+            "pos_x": "1550",
+            "pos_y": "-100",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_sistema_opciones",
+            "bot_id": "6",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_sistema_opciones\",\"title\":\"Opciones de Continuación\",\"text\":\"¿Cómo deseas continuar?\",\"button_text\":\"Opciones\",\"footer\":\"Elige tu siguiente paso\",\"sections\":\"Acciones|💰 Ver precios Software::Consultar lista de tarifas, 📋 Quiero una cotización::Solicitar presupuesto a medida, 🤖 Preguntar a la IA::Resolver dudas técnicas con IA, 🔙 Volver al Menú::Regresar al inicio\"}",
+            "pos_x": "1850",
+            "pos_y": "50",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_software_custom",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_software_custom\",\"text\":\"🔧 *Sistema Personalizado a Medida*\\n\\nDesarrollo exclusivo adaptado a la lógica y flujos específicos de tu empresa o startup.\\n\\n💰 *Precio:* Cotización a medida según requerimientos técnicos.\\n\\n_Cuéntanos qué necesitas y elaboramos la propuesta._\"}",
+            "pos_x": "1550",
+            "pos_y": "200",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_software_ia_reply",
+            "bot_id": "6",
+            "type": "ai_reply",
+            "data": "{\"uid\":\"nuevo_ia_software_ia_reply\",\"system_prompt\":\"Eres un consultor experto en software y desarrollo digital de Z1ULTRA. Explica alcances técnicos, tecnologías recomendadas y tiempos estimados.\",\"prompt\":\"{{user_query}}\",\"model\":\"gpt-4o-mini\",\"temperature\":0.7,\"max_tokens\":500,\"variable\":\"respuesta_ia\"}",
+            "pos_x": "2450",
+            "pos_y": "100",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_software_intro",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_software_intro\",\"text\":\"💻 *Soluciones de Software*\\n\\nCreamos diferentes tipos de soluciones digitales adaptadas a tus necesidades comerciales y operativas.\\n\\n¿Qué tipo de desarrollo estás buscando?\"}",
+            "pos_x": "950",
+            "pos_y": "100",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_software_menu",
+            "bot_id": "6",
+            "type": "list",
+            "data": "{\"uid\":\"nuevo_ia_software_menu\",\"title\":\"Soluciones de Software\",\"text\":\"Selecciona la opción de software que te interesa:\",\"button_text\":\"Ver Soluciones\",\"footer\":\"Elige un tipo de desarrollo\",\"sections\":\"Desarrollo de Software|🖥️ Sistema para negocio::Control de ventas e inventario, 🌐 Página web::Diseño web corporativo, 📱 Aplicación móvil::Android y iOS a medida, 🔧 Sistema personalizado::Desarrollo según requerimientos, 💡 Asesoría Software con IA::Consultar requerimientos con IA\"}",
+            "pos_x": "1250",
+            "pos_y": "100",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_software_precios_texto",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_software_precios_texto\",\"text\":\"💻 *Lista de Precios - Software y Desarrollo:*\\n\\n• 🖥️ *Sistema para negocio:* Desde {{precio_sistema}}\\n• 🌐 *Página web:* Desde {{precio_web}}\\n• 📱 *Aplicación móvil:* Desde {{precio_app}}\\n• 🔧 *Desarrollo a medida:* Cotización personalizada\\n\\nTodos los proyectos incluyen garantía, soporte y capacitación.\"}",
+            "pos_x": "2150",
+            "pos_y": "-50",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_start",
+            "bot_id": "6",
+            "type": "start",
+            "data": "{\"uid\":\"nuevo_ia_start\",\"label\":\"Inicio\"}",
+            "pos_x": "100",
+            "pos_y": "300",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_tortas",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_tortas\",\"text\":\"🎂 *Tortas para Eventos y Cumpleaños*\\n\\nElaboramos tortas temáticas para matrimonios, cumpleaños, aniversarios y reuniones corporativas.\\n\\n💰 *Precios:* Desde $35.00 hasta $65.00 USD (según porciones y diseño personalizado).\\n\\n_Pedidos con al menos 24 a 48 horas de anticipación._\"}",
+            "pos_x": "1550",
+            "pos_y": "900",
+            "created_at": "2026-08-29 15:30:19"
+        },
+        {
+            "id": "nuevo_ia_web",
+            "bot_id": "6",
+            "type": "text",
+            "data": "{\"uid\":\"nuevo_ia_web\",\"text\":\"🌐 *Página Web Profesional*\\n\\nDiseño web moderno, responsive (móvil y PC), optimizado para SEO y conversión de clientes.\\n\\n💰 *Precio:* Desde {{precio_web}} (según diseño y secciones)\\n\\n_Incluye integración con WhatsApp y formulario de contacto._\"}",
+            "pos_x": "1550",
+            "pos_y": "0",
+            "created_at": "2026-08-29 15:30:19"
+        }
+    ],
+    "edges": [
+        {
+            "id": "edge_app_opciones",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_app",
+            "to_block_id": "nuevo_ia_sistema_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_bienvenida_menu",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_bienvenida",
+            "to_block_id": "nuevo_ia_menu",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_chat_input_openai",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_chat_input",
+            "to_block_id": "nuevo_ia_openai_global",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_chat_intro_input",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_chat_intro",
+            "to_block_id": "nuevo_ia_chat_input",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_cotiza_nombre",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_cotizacion",
+            "to_block_id": "nuevo_ia_cliente_nombre",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_crm_atencion_cotiza",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_atencion",
+            "to_block_id": "nuevo_ia_cotizacion",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_crm_clientes_cotiza",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_clientes",
+            "to_block_id": "nuevo_ia_cotizacion",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_crm_ia_reply_opc",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_ia_reply",
+            "to_block_id": "nuevo_ia_respuesta_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_crm_intro_menu",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_intro",
+            "to_block_id": "nuevo_ia_crm_menu",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_crm_menu_atencion",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_menu",
+            "to_block_id": "nuevo_ia_crm_atencion",
+            "condition_type": "match",
+            "condition_value": "💬 Atención al cliente"
+        },
+        {
+            "id": "edge_crm_menu_clientes",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_menu",
+            "to_block_id": "nuevo_ia_crm_clientes",
+            "condition_type": "match",
+            "condition_value": "👥 Gestión de clientes"
+        },
+        {
+            "id": "edge_crm_menu_ia_asesor",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_menu",
+            "to_block_id": "nuevo_ia_openai_crm",
+            "condition_type": "match",
+            "condition_value": "❓ Asesoría CRM con IA"
+        },
+        {
+            "id": "edge_crm_menu_ia_auto",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_menu",
+            "to_block_id": "nuevo_ia_openai_crm",
+            "condition_type": "match",
+            "condition_value": "🤖 Automatización con IA"
+        },
+        {
+            "id": "edge_crm_menu_precios",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_menu",
+            "to_block_id": "nuevo_ia_crm_precios",
+            "condition_type": "match",
+            "condition_value": "💰 Ver planes y precios CRM"
+        },
+        {
+            "id": "edge_crm_menu_ventas",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_menu",
+            "to_block_id": "nuevo_ia_crm_ventas",
+            "condition_type": "match",
+            "condition_value": "📈 Automatización de ventas"
+        },
+        {
+            "id": "edge_crm_menu_whatsapp",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_menu",
+            "to_block_id": "nuevo_ia_crm_whatsapp",
+            "condition_type": "match",
+            "condition_value": "📲 Automatización WhatsApp"
+        },
+        {
+            "id": "edge_crm_precios_cotiza",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_precios",
+            "to_block_id": "nuevo_ia_cotizacion",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_crm_ventas_cotiza",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_ventas",
+            "to_block_id": "nuevo_ia_cotizacion",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_crm_whatsapp_cotiza",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_crm_whatsapp",
+            "to_block_id": "nuevo_ia_cotizacion",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_custom_opciones",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_software_custom",
+            "to_block_id": "nuevo_ia_sistema_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_display_opciones",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_respuesta_display",
+            "to_block_id": "nuevo_ia_respuesta_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_menu_asesor",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_menu",
+            "to_block_id": "nuevo_ia_asesor",
+            "condition_type": "match",
+            "condition_value": "👤 Hablar con un asesor"
+        },
+        {
+            "id": "edge_menu_crm",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_menu",
+            "to_block_id": "nuevo_ia_crm_intro",
+            "condition_type": "match",
+            "condition_value": "⚙️ Automatización CRM"
+        },
+        {
+            "id": "edge_menu_ia",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_menu",
+            "to_block_id": "nuevo_ia_chat_intro",
+            "condition_type": "match",
+            "condition_value": "🤖 Hablar con la IA"
+        },
+        {
+            "id": "edge_menu_postres",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_menu",
+            "to_block_id": "nuevo_ia_postres_intro",
+            "condition_type": "match",
+            "condition_value": "🍰 Postres"
+        },
+        {
+            "id": "edge_menu_soft",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_menu",
+            "to_block_id": "nuevo_ia_software_intro",
+            "condition_type": "match",
+            "condition_value": "💻 Software"
+        },
+        {
+            "id": "edge_necesidad_final",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_cliente_necesidad",
+            "to_block_id": "nuevo_ia_cliente_final",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_nombre_telefono",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_cliente_nombre",
+            "to_block_id": "nuevo_ia_cliente_telefono",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_openai_crm_reply",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_openai_crm",
+            "to_block_id": "nuevo_ia_crm_ia_reply",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_openai_global_display",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_openai_global",
+            "to_block_id": "nuevo_ia_respuesta_display",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_openai_postres_reply",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_openai_postres",
+            "to_block_id": "nuevo_ia_postres_ia_reply",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_openai_soft_ai_reply",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_openai_software",
+            "to_block_id": "nuevo_ia_software_ia_reply",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_postres_cat_opc",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_postres_catalogo",
+            "to_block_id": "nuevo_ia_respuesta_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_postres_especiales_opc",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_pedidos_especiales",
+            "to_block_id": "nuevo_ia_respuesta_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_postres_ia_reply_opc",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_postres_ia_reply",
+            "to_block_id": "nuevo_ia_respuesta_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_postres_intro_menu",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_postres_intro",
+            "to_block_id": "nuevo_ia_postres_menu",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_postres_menu_especiales",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_postres_menu",
+            "to_block_id": "nuevo_ia_pedidos_especiales",
+            "condition_type": "match",
+            "condition_value": "🎁 Pedidos especiales"
+        },
+        {
+            "id": "edge_postres_menu_ia",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_postres_menu",
+            "to_block_id": "nuevo_ia_openai_postres",
+            "condition_type": "match",
+            "condition_value": "🍓 Recomendación con IA"
+        },
+        {
+            "id": "edge_postres_menu_precios",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_postres_menu",
+            "to_block_id": "nuevo_ia_postres_precios",
+            "condition_type": "match",
+            "condition_value": "💰 Ver precios Postres"
+        },
+        {
+            "id": "edge_postres_menu_tortas",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_postres_menu",
+            "to_block_id": "nuevo_ia_tortas",
+            "condition_type": "match",
+            "condition_value": "🎂 Tortas para eventos"
+        },
+        {
+            "id": "edge_postres_menu_ver",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_postres_menu",
+            "to_block_id": "nuevo_ia_postres_catalogo",
+            "condition_type": "match",
+            "condition_value": "🍰 Ver postres"
+        },
+        {
+            "id": "edge_postres_precios_opc",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_postres_precios",
+            "to_block_id": "nuevo_ia_respuesta_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_postres_tortas_opc",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_tortas",
+            "to_block_id": "nuevo_ia_respuesta_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_resp_opc_asesor",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_respuesta_opciones",
+            "to_block_id": "nuevo_ia_asesor",
+            "condition_type": "match",
+            "condition_value": "👤 Hablar con un asesor"
+        },
+        {
+            "id": "edge_resp_opc_cotiza",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_respuesta_opciones",
+            "to_block_id": "nuevo_ia_cotizacion",
+            "condition_type": "match",
+            "condition_value": "📋 Quiero una cotización"
+        },
+        {
+            "id": "edge_resp_opc_menu",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_respuesta_opciones",
+            "to_block_id": "nuevo_ia_menu",
+            "condition_type": "match",
+            "condition_value": "📋 Menú Principal"
+        },
+        {
+            "id": "edge_resp_opc_pregunta",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_respuesta_opciones",
+            "to_block_id": "nuevo_ia_chat_intro",
+            "condition_type": "match",
+            "condition_value": "🤖 Hacer otra pregunta a la IA"
+        },
+        {
+            "id": "edge_sistema_opciones",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_sistema",
+            "to_block_id": "nuevo_ia_sistema_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_soft_ia_reply_opc",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_software_ia_reply",
+            "to_block_id": "nuevo_ia_respuesta_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_soft_intro_menu",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_software_intro",
+            "to_block_id": "nuevo_ia_software_menu",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_soft_menu_app",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_software_menu",
+            "to_block_id": "nuevo_ia_app",
+            "condition_type": "match",
+            "condition_value": "📱 Aplicación móvil"
+        },
+        {
+            "id": "edge_soft_menu_custom",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_software_menu",
+            "to_block_id": "nuevo_ia_software_custom",
+            "condition_type": "match",
+            "condition_value": "🔧 Sistema personalizado"
+        },
+        {
+            "id": "edge_soft_menu_ia",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_software_menu",
+            "to_block_id": "nuevo_ia_openai_software",
+            "condition_type": "match",
+            "condition_value": "💡 Asesoría Software con IA"
+        },
+        {
+            "id": "edge_soft_menu_sistema",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_software_menu",
+            "to_block_id": "nuevo_ia_sistema",
+            "condition_type": "match",
+            "condition_value": "🖥️ Sistema para negocio"
+        },
+        {
+            "id": "edge_soft_menu_web",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_software_menu",
+            "to_block_id": "nuevo_ia_web",
+            "condition_type": "match",
+            "condition_value": "🌐 Página web"
+        },
+        {
+            "id": "edge_soft_opc_cotiza",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_sistema_opciones",
+            "to_block_id": "nuevo_ia_cotizacion",
+            "condition_type": "match",
+            "condition_value": "📋 Quiero una cotización"
+        },
+        {
+            "id": "edge_soft_opc_ia",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_sistema_opciones",
+            "to_block_id": "nuevo_ia_openai_software",
+            "condition_type": "match",
+            "condition_value": "🤖 Preguntar a la IA"
+        },
+        {
+            "id": "edge_soft_opc_precios",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_sistema_opciones",
+            "to_block_id": "nuevo_ia_software_precios_texto",
+            "condition_type": "match",
+            "condition_value": "💰 Ver precios Software"
+        },
+        {
+            "id": "edge_soft_opc_volver",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_sistema_opciones",
+            "to_block_id": "nuevo_ia_menu",
+            "condition_type": "match",
+            "condition_value": "🔙 Volver al Menú"
+        },
+        {
+            "id": "edge_soft_precios_cotiza",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_software_precios_texto",
+            "to_block_id": "nuevo_ia_cotizacion",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_start_bienvenida",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_start",
+            "to_block_id": "nuevo_ia_bienvenida",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_telefono_necesidad",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_cliente_telefono",
+            "to_block_id": "nuevo_ia_cliente_necesidad",
+            "condition_type": "default",
+            "condition_value": null
+        },
+        {
+            "id": "edge_web_opciones",
+            "bot_id": "6",
+            "from_block_id": "nuevo_ia_web",
+            "to_block_id": "nuevo_ia_sistema_opciones",
+            "condition_type": "default",
+            "condition_value": null
+        }
+    ]
+}
